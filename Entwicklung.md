@@ -11,7 +11,7 @@ git clone https://github.com/mediathekview/MSearch.git
 cd MediathekView
 ```
 
-# Git workflow [Git Flow cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/)
+# Git workflow [Git Flow cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/index.de_DE.html)
 ```bash
 # Installationsanweisungen findest du im Cheatsheet.
 git flow init # Alle Einstellungen auf Standard
