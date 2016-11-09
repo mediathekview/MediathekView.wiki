@@ -8,6 +8,7 @@ mkdir mediathekview
 cd mediathekview
 git clone https://github.com/mediathekview/MediathekView.git
 git clone https://github.com/mediathekview/MSearch.git
+cd MediathekView
 ```
 
 # Git workflow [Git Flow cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/)
