@@ -1,6 +1,6 @@
 # Vorraussetzungen
 - Oracle JDK 8 / OpenJDK 8 + JavaFX
-- git
+- git und git-flow
 
 # Code auschecken
 ```bash
