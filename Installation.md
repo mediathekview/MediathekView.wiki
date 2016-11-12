@@ -1,3 +1,9 @@
+Eine ausführliche Anleitung zur Installation von MediathekView finden Sie unter <https://sourceforge.net/p/zdfmediathk/wiki/Anleitung/>. Hier soll eine überarbeitete Version entstehen.
+
+
+***
+
+
 # Vorraussetzungen
 Neben der eigentlichen Anwendung benötigt man zum ausführen von MediathekView (MV) eine aktuelle Version der Java-Laufzeitumgebung. Je nach Betriebssystem gibt es verschiedenen Wege um Java zu installieren.
 
@@ -28,4 +34,4 @@ Wie für Java ist MV oft über den Paketmanager der Distribution erhältlich.
 * Herrunterladen der *.zip-Datei auf den Rechner
 * Entpacken der zip-Datei an einer geeigneten Stelle, z.B. unter C:\Users\<Benutzername>\MediathekView\
 * In der entpackten Ordnerstruktur befindet sich die Programmdatei MediathekView.exe
-* Nach der Installation kann die *.zip-Datei gelöscht werden
+* Nach der Installation kann die *.zip-Datei gelöscht werden## # 
