@@ -8,7 +8,7 @@ Eine ausführliche Anleitung zur Installation von MediathekView finden Sie unter
 Neben der eigentlichen Anwendung benötigt man zum ausführen von MediathekView (MV) eine aktuelle Version der Java-Laufzeitumgebung. Je nach Betriebssystem gibt es verschiedenen Wege um Java zu installieren.
 
 ## Linux
-Java ist meist als Paket im Paketmanager der Distribution verfügbar. Neben der Java-Laufzeitumgebung ist zusätzlich noch OpenJFX benötigt.
+Java ist meist als Paket im Paketmanager der Distribution verfügbar. Neben der Java-Laufzeitumgebung ist zusätzlich noch OpenJFX benötigt. 
 
 ## Windows
 Unter <https://java.com> stehen Installationspakete zum Download bereit.
@@ -19,6 +19,11 @@ Unter <https://java.com> stehen Installationspakete zum Download bereit.
 # Installation
 ## Linux
 Wie für Java ist MV oft über den Paketmanager der Distribution erhältlich.
+
+Ubuntu/Debian:
+```bash
+apt install openjdk-8-jre openjfx
+```
 
 ## macOS/OSX ab 10.7.3
 * Auswählen des Disk-Images mit der letzten Version von MV auf der Download-Seite
