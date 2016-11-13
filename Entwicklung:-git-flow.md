@@ -42,7 +42,7 @@ git pull origin develop
 git merge 'feature/#112' # Änderungen in `develop` mergen
 git push origin develop # Änderungen hochladen
 ```
-Nach Fertigstellung des Features entferne das Label "InBearbeitung" beim Issue wieder und füge "Releasebereit" hinzu, setze Assignees zusätzlich auf alex1702.
+Nach Fertigstellung des Features entferne das Label "InBearbeitung" beim Issue wieder und füge "Fertig" hinzu, setze Assignees zusätzlich auf alex1702.
 
 ## HotFix entwickeln
 Issue auf GitHub erstellen oder vorhandenes verwenden. z.B. #113.
@@ -74,7 +74,7 @@ git checkout -b 'hotfix/#113' master # Beispiel für Bug #113
 git push origin 'hotfix/#113' # Hochladen des Hotfix zu GitHub
 ```
 
-Nach Fertigstellung des Hotfix entferne im Issue das Label "InBearbeitung" wieder und füge stattdessen "Releasebereit" hinzu.
+Nach Fertigstellung des Hotfix entferne im Issue das Label "InBearbeitung" wieder und füge stattdessen "Fertig" hinzu.
 Setze Assignees zusätzlich auf alex1702.  
 Erstelle als letztes noch **2** Pull Requests: Einmal gegen `master` und einmal gegen `develop`.
 [CheatSheet]: https://danielkummer.github.io/git-flow-cheatsheet/index.de_DE.html
