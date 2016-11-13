@@ -8,17 +8,19 @@ Eine ausführliche Anleitung zur Installation von MediathekView finden Sie unter
 Neben der eigentlichen Anwendung benötigt man zum ausführen von MediathekView (MV) eine aktuelle Version der Java-Laufzeitumgebung. Je nach Betriebssystem gibt es verschiedenen Wege um Java zu installieren.
 
 ## Linux
-Java ist meist als Paket im Paketmanager der Distribution verfügbar. Neben der Java-Laufzeitumgebung _openjdk_ ist zusätzlich noch _OpenJFX_ notwendig. 
+Java ist meist als Paket im Paketmanager der Distribution verfügbar. Neben der Java-Laufzeitumgebung _OpenJDK_ ist zusätzlich noch _OpenJFX_ notwendig. OpenJFX ist Teil des OpenJDK Projekt und sollte ab Version 8 in einem Paket ausgeliefert werden (siehe <https://wiki.openjdk.java.net/display/OpenJFX/Platforms>).
 
 ### Installation über die Kommandozeile
+Die aktuelleste Anleitung zur Installation von openjdk über die Kommandozeile ist unter <http://openjdk.java.net/install/> zu finden.
+
 Ubuntu, Debian, Linux Mint:
 ```bash
-sudo apt install openjdk-8-jre openjfx
+sudo apt install openjdk-8-jre
 ```
 
 Red Hat, Fedora, OpenSuse:
 ```bash
-su -c "yum install java-1.8.0-openjdk netbeans-javafx"
+su -c "yum install java-1.8.0-openjdk"
 ```
 
 ## Windows
@@ -27,9 +29,21 @@ Unter <https://java.com> stehen Installationspakete für Java zum Download berei
 ## macOS / OSX
 Unter <https://java.com> stehen Installationspakete für Java zum Download bereit. Für Anwender ist die Standardversion von Java (JRE - Java Runtime Environment) ab Version 8 ausreichend.
 
+# Vorraussetzungen - Video Player
+Um die Dateien aus der Mediathek abzuspielen ist ein Video Player notwendig.
+Je nach Betriebssystem stehen hier mehrere Programme zur Auswahl:
+* VLC media player <https://www.videolan.org/> - Linux, Windows und macOS
+** Hinweis: Unter OpenSuse ist für VLC noch zusätzlich das Paket vlc-codecs erforderlich.
+* Videos / Totem <https://wiki.gnome.org/Apps/Videos> - Linux mit GNOME-Desktop
+* u.v.a.
+Eine Anleitung zur Installation finden Sie auf der Homepage des jeweiligen Video Players.
+
 # Installation
 ## Linux
-Wie Java ist MV oft über den Paketmanager der Distribution erhältlich. 
+Wie Java ist MV oft über den Paketmanager der Distribution erhältlich. Neben der eigentlichen Anwendung sind noch zwei Pakete für die Handhabung von Videodaten notwendig.
+Je nach Verfügbarkeit muss jeweils eines der unten aufgeführten Pakete installiert werden: 
+* flvstreamer oder rtmpdump
+* FFmpeg oder avconv
 
 ### Installation über die Kommandozeile
 Ubuntu, Debian, Linux Mint:
