@@ -12,7 +12,7 @@ git clone https://github.com/mediathekview/MSearch.git
 cd MediathekView
 ```
 
-## `git-flow`
+## `git-flow` Workflow
 Siehe [[Entwicklung: git-flow|Entwicklung:-git-flow]] 
 
 ## weitergehender Allgemeiner `git`-Workflow
