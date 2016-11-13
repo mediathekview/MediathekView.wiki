@@ -1,5 +1,7 @@
+- [Cheatsheet][CheatSheet]
+- [Überblick](http://nvie.com/files/Git-branching-model.pdf) (engl., PDF ~4MB)
+
 # `git-flow` Workflow
-[Cheatsheet][CheatSheet]
 ```bash
 # Installationsanweisungen findest du im Cheatsheet.
 git flow init # Alle Einstellungen auf Standard
