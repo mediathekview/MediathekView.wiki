@@ -4,26 +4,26 @@ Eine ausführliche Anleitung zur Installation von MediathekView finden Sie unter
 ***
 
 
-# Vorraussetzungen
+# Vorraussetzungen - Java und JavaFX
 Neben der eigentlichen Anwendung benötigt man zum ausführen von MediathekView (MV) eine aktuelle Version der Java-Laufzeitumgebung. Je nach Betriebssystem gibt es verschiedenen Wege um Java zu installieren.
 
 ## Linux
-Java ist meist als Paket im Paketmanager der Distribution verfügbar. Neben der Java-Laufzeitumgebung ist zusätzlich noch OpenJFX benötigt. 
-
-## Windows
-Unter <https://java.com> stehen Installationspakete zum Download bereit.
-
-## macOS / OSX
-Unter <https://java.com> stehen Installationspakete zum Download bereit.
-
-# Installation
-## Linux
-Wie für Java ist MV oft über den Paketmanager der Distribution erhältlich.
+Java ist meist als Paket im Paketmanager der Distribution verfügbar. Neben der Java-Laufzeitumgebung opnejdk ist zusätzlich noch OpenJFX notwendig. 
 
 Ubuntu/Debian:
 ```bash
 apt install openjdk-8-jre openjfx
 ```
+
+## Windows
+Unter <https://java.com> stehen Installationspakete für Java zum Download bereit. Für Anwender ist die Standardversion von Java (JRE - Java Runtime Environment) ab Version 8 ausreichend.
+
+## macOS / OSX
+Unter <https://java.com> stehen Installationspakete für Java zum Download bereit. Für Anwender ist die Standardversion von Java (JRE - Java Runtime Environment) ab Version 8 ausreichend.
+
+# Installation
+## Linux
+Wie Java ist MV oft über den Paketmanager der Distribution erhältlich.
 
 ## macOS/OSX ab 10.7.3
 * Auswählen des Disk-Images mit der letzten Version von MV auf der Download-Seite
@@ -39,4 +39,4 @@ apt install openjdk-8-jre openjfx
 * Herrunterladen der *.zip-Datei auf den Rechner
 * Entpacken der zip-Datei an einer geeigneten Stelle, z.B. unter C:\Users\<Benutzername>\MediathekView\
 * In der entpackten Ordnerstruktur befindet sich die Programmdatei MediathekView.exe
-* Nach der Installation kann die *.zip-Datei gelöscht werden## # 
+* Nach der Installation kann die *.zip-Datei gelöscht werden
