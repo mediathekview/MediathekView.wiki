@@ -15,7 +15,7 @@ Label "InBearbeitung" setzen und Assignee auf dich.
 ```bash
 git fetch -p # -p/--purge entfernt Branch-Referenzen die Remote nicht mehr existieren.
 git checkout develop
-git pull origin develop
+git pull --rebase origin develop
 # Als Name wird immer eine Issue Nummer verwendet, optional kann zusätzlich noch ein Name vergeben werden.
 git flow feature start '#112' # Beispiel für Feature #112
 #
@@ -23,14 +23,14 @@ git flow feature start '#112' # Beispiel für Feature #112
 #
 git fetch -p
 git checkout develop
-git pull origin develop
+git pull --rebase origin develop
 git flow feature finish '#112' # Feature fertig stellen (Es wird automatisch in `develop` gemergt und auf GitHub hochgeladen.)
 ```
 #### Ohne `git-flow`
 ```bash
 git fetch -p
 git checkout develop
-git pull origin develop
+git pull --rebase origin develop
 # Als Name wird immer eine Issue Nummer verwendet, optional kann zusätzlich noch ein Name vergeben werden.
 git checkout -b 'feature/#112' # Beispiel für Feature #112
 #
@@ -38,7 +38,7 @@ git checkout -b 'feature/#112' # Beispiel für Feature #112
 #
 git fetch -p
 git checkout develop
-git pull origin develop
+git pull --rebase origin develop
 git merge 'feature/#112' # Änderungen in `develop` mergen
 git push origin develop # Änderungen hochladen
 ```
@@ -52,7 +52,7 @@ Label "InBearbeitung" setzen und Assignee auf dich setzen.
 ```bash
 git fetch -p
 git checkout master
-git pull origin master
+git pull --rebase origin master
 # Als Name wird wieder nur eine Issue Nummer verwendet, optional kann zusätzlich noch ein Name vergeben werden.
 git flow hotfix start '#113' # Beispiel Hotfix #113
 #
@@ -65,7 +65,7 @@ git push origin 'hotfix/#113' # Hochladen des Hotfix zu GitHub
 ```bash
 git fetch -p
 git checkout master
-git pull origin master
+git pull --rebase origin master
 # Als Name wird wieder nur eine Issue Nummer verwendet, optional kann zusätzlich noch ein Name vergeben werden.
 git checkout -b 'hotfix/#113' master # Beispiel für Bug #113
 #
