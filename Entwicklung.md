@@ -19,44 +19,75 @@ git flow init # Alle Einstellungen auf Standard
 ```
 
 ## Feature entwickeln
+Issue auf Github erstellen oder vorhandenes verwenden. z.B. #112.
+Label "inBearbeitung" setzen und Assignees auf dich setzen.
+#### Mit Gitflow
 ```bash
-# Als Name wird immer eine Issue Nummer verwendet, also vorher ein Issue erstellen, wenn nicht schon vorhanden.
-git flow feature start '#112' # Beispiel
-# entwickeln
-git flow feature finish '#112' # Feature fertig stellen
+git fetch -p
+git checkout develop
+git pull origin develop
+# Als Name wird immer eine Issue Nummer verwendet
+git flow feature start '#112' # Beispiel für Feature #112
+# deine Änderungen am Code machen und mit git add und git commit arbeiten.
+git fetch -p
+git checkout develop
+git pull origin develop
+git flow feature finish '#112' # Feature fertig stellen (Es wird automatisch in develop gemergt und auf github hochgeladen.)
 ```
-## HotFix entwickeln
+#### Ohne Gitflow
 ```bash
+git fetch -p
+git checkout develop
+git pull origin develop
+# Als Name wird immer eine Issue Nummer verwendet
+git checkout -b 'feature/#112' # Beispiel für Feature #112
+# deine Änderungen am Code machen und mit git add und git commit arbeiten.
+git fetch -p
+git checkout develop
+git pull origin develop
+git merge 'feature/#112' # Änderungen in develop mergen
+git push origin develop # Änderungen hochladen
+```
+Nach fertigstellung des Features entferne das Label "inBearbeitung" wieder beim Issue und füge "ReleaseBereit" hinzu.
+Setze Assignees zusätzlich auf alex1702.
+
+## HotFix entwickeln
+Issue auf Github erstellen oder vorhandenes verwenden. z.B. #113.
+Label "inBearbeitung" setzen und Assignees auf dich setzen.
+
+#### Mit Gitflow
+```bash
+git fetch -p
+git checkout master
+git pull origin master
 # Als Name wird wieder nur eine Issue Nummer verwendet.
-git flow hotfix start '#113' # Beispiel
-# hotfix entwickeln
-git push origin '#113' # Hochladen und Pull Request erstellen.
+git flow hotfix start '#113' # Beispiel Hotfix #113
+# deine Änderungen am Code machen und mit git add und git commit arbeiten.
+git push origin 'hotfix/#113' # Hochladen des Hotfix zu Github
 ```
 
-# Git Workflow
-
-## Feature entwickeln
+#### Ohne Gitflow
 ```bash
-# Als Name wird immer eine Issue Nummer verwendet, also vorher ein Issue erstellen, wenn nicht schon vorhanden.
-git checkout -b 'feature/#112' master # Beispiel für Feature #112
-git push -u origin 'feature/#112' # Pusht den Beispiel branch
-# Weiteres siehe: Weitergehender allgemeiner git Workflow
-```
-## HotFix entwickeln
-```bash
+git fetch -p
+git checkout master
+git pull origin master
 # Als Name wird wieder nur eine Issue Nummer verwendet.
-git checkout -b 'hotfix/#112' master # Beispiel für Bug #112
-git push -u origin 'hotfix/#112' # Pusht den Beispiel branch
-# Weiteres siehe: Weitergehender allgemeiner git Workflow
+git checkout -b 'hotfix/#113' master # Beispiel für Bug #113
+# deine Änderungen am Code machen und mit git add und git commit arbeiten.
+git push origin 'hotfix/#113' # Hochladen des Hotfix zu Github
 ```
+
+Nach fertigstellung des Hotfix entferne das Label "inBearbeitung" wieder und füge "ReleaseBereit" beim Issue hinzu.
+Setze Assignees zusätzlich auf alex1702.
+Erstelle als letztes noch 2 Pull Requests: Einmal gegen master und einmal gegen develop.
 
 ## Weitergehender allgemeiner git Workflow
 ```bash
 # entwickeln
 git push # Regelmäßig bzw. am besten nach jedem baufähigen Commit.
 # Wenn die Entwicklung fertig ist nochmal pushen und dann Pull Request erstellen. Dann ggf. nötige Änderungen einbauen und nach erfolgreichem merge den branch löschen. Entweder via GitHub oder:
-git branch -d [branchname hier, z.B. feature/#112]
-git push origin --delete [branchname hier]
+git branch -d [branchname hier, z.B. feature/#112] # Löscht den Branch lokal
+git push origin :[branchname hier] # Löscht den Branch bei Github
 ```
 
 # Allgemeiner Git Hinweis
