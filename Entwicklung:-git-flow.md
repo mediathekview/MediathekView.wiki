@@ -39,7 +39,7 @@ git checkout -b 'feature/#112' # Beispiel für Feature #112
 git fetch -p
 git checkout develop
 git pull --rebase origin develop
-git merge 'feature/#112' # Änderungen in `develop` mergen
+git merge --no-ff 'feature/#112' # Änderungen in `develop` mergen
 git push origin develop # Änderungen hochladen
 ```
 Nach Fertigstellung des Features entferne das Label "InBearbeitung" beim Issue wieder und füge "Fertig" hinzu, setze Assignees zusätzlich auf alex1702.
