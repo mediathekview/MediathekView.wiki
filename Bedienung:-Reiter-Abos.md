@@ -42,18 +42,20 @@ Für diese Suche ist in der Regel kein regex erforderlich. Eine Klartexteingabe 
 
 ###Ausschliessendes Regex mit oder-Verknüpfung
 Thema "Tatort" und Titel: 
-'''#:(?!.*(Vorschau|BRISANT)).*'''
+```
+#:(?!.*(Vorschau|BRISANT)).*
+```
 Damit werden alle Filme mit Thema "Tatort", die im Titel nicht "Vorschau" oder "BRISANT" enthalten, gefunden.
 
 ###Kombiniertes Regex für Titel
     #:Sendung mit der Maus vom (?!.*\(mit).*
-Damit werden alle Filme gefunden, die im Titel mit 'Sendung mit der Maus vom' beginnen, aber nicht '(mit' enthalten. Ganze Sendungen mit Gebärdensprache kann man auf diese Weise ausschliessen, denn die tauchen in der Liste z.B. so auf: "Sendung mit der Maus vom 17.02.2013 (mit ...", während die normale Sendung ohne den "(mit ..." Teil im Titel ist.
+Damit werden alle Filme gefunden, die im Titel mit 'Sendung mit der Maus vom' beginnen, aber **nicht** '(mit' enthalten. Ganze Sendungen mit Gebärdensprache kann man auf diese Weise ausschliessen, denn die tauchen in der Liste z.B. so auf: "Sendung mit der Maus vom 17.02.2013 (mit ...", während die normale Sendung ohne den "(mit ..." Teil im Titel ist.
 
 Vorgehensweise:
 1. In der Filmliste den Sender und das Thema auswählen.
 2. Ein geeignetes Regex-Muster aus der Anleitung in das Feld "Titel" der Filmliste kopieren.
 3. Das Regex solange modifizieren, bis das Ergebnis in der Filmliste den Erwartungen entspricht. (rot = Syntax fehlerhaft, blau = Syntax OK)
-4. Rechtsklick auf einen Eintrag in der Filmliste, und den Kontextmenü-Befehl "Abo -> Abo aus Filter anlegen" auswählen.
+4. Rechtsklick auf einen Eintrag in der Filmliste, und den Kontextmenü-Befehl _Abo_ -> _Abo aus Filter anlegen_ auswählen.
 
 ###Fazit:
 Die Suche nach bestimmten Sendungen ist zwar kein Glücksspiel, aber keineswegs fehlerfrei. Manchmal werden in den Sendern Gruppen neu zusammengestellt, was heute im Thema "Sonntagsfilm" war, kann eine Woche später im Thema "Herzkino" sein. Bei ARTE z.B. kann man direkt erkennen, wann ein Sachbearbeiter in Urlaub war: Da laufen dann 2 Serienteile ohne Nummer, und beim 3. Teil ist dann die Nummer plötzlich wieder da. Auch Tippfehler, auf die ein Abo nicht reagieren kann, sind in den Sendern schon vorgekommen. Wenn man eine Sendung in der Filmliste vermisst, empfiehlt es sich, direkt in der Sendermediathek nachzusehen, ob es diese Sendung dort gibt, und dann exakt nach dem dort verwendeten Titel in der Filmliste zu suchen. Das hat schon öfter zum Erfolg geführt.
