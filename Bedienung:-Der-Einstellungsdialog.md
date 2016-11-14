@@ -1,6 +1,6 @@
 # Öffnen des Dialogs
-*Windows und Linux: Das Fenster mit den Einstellungen erreicht man im Menü unter _Datei_ -> _Einstellungen_ oder mit "F4".
-*OS X: Menü _MediathekView_ -> _Einstellungen_ oder durch Drücken von "cmd+," (Command-Taste+Komma).
+* Windows und Linux: Das Fenster mit den Einstellungen erreicht man im Menü unter _Datei_ -> _Einstellungen_ oder mit "F4".
+* OS X: Menü _MediathekView_ -> _Einstellungen_ oder durch Drücken von "cmd+," (Command-Taste+Komma).
 
 Im Folgenden wird nur eine Auswahl von Einstellungen beschrieben. Man beachte, dass zu vielen Einstellungen über den Hilfe-Button (HILFE oder Rettungsring-Symbol) direkt an der entsprechenden Stelle Erklärungen abgegeben werden.
 
@@ -14,7 +14,7 @@ Diese Option ermöglicht es, dass bei der Eingabe eines Zeichens in ein Filterfe
 Reduziert den Umfang der Filmliste auf die Zeitspanne von xx Tagen (z.B. 2 Tage), was auch Rechnern mit geringem Arbeitsspeicher ein flüssiges Arbeiten erlaubt. Natürlich können dann mit dieser Einstellung auch nur Sendungen der letzten xx Tage gefunden werden.
 
 ### Programmupdate
-Damit kann das Programm überprüfen, ob es eine neue Version gibt. Dabei wird die Datei http://zdfmediathk.sourceforge.net/prog-info.xml heruntergeladen und die darin enthaltene Versionsnummer mit der des Programms verglichen. Unterscheiden sich diese Nummern, wird das mit der URL zum Download der neuen Version angezeigt. Es werden dabei keine Daten (Seriennummer oder ähnliches) übertragen. Das Programm wird auch nicht automatisch aktualisiert. Ist diese Funktion eingeschaltet, wird die Überprüfung einmal täglich beim ersten Start durchgeführt.
+Damit kann das Programm überprüfen, ob es eine neue Version gibt. Dabei wird die Datei [prog-info.xml](http://zdfmediathk.sourceforge.net/prog-info.xml) heruntergeladen und die darin enthaltene Versionsnummer mit der des Programms verglichen. Unterscheiden sich diese Nummern, wird das mit der URL zum Download der neuen Version angezeigt. Es werden dabei keine Daten (Seriennummer oder ähnliches) übertragen. Das Programm wird auch nicht automatisch aktualisiert. Ist diese Funktion eingeschaltet, wird die Überprüfung einmal täglich beim ersten Start durchgeführt.
 
 ##Erweitert
 ### User-Agent
