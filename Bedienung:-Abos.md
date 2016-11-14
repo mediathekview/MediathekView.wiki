@@ -21,7 +21,7 @@ Abofelder ohne Inhalt werden bei der Suche nicht berücksichtigt; der Inhalt die
 
 Bei Sendereihen-Folgen muss man bei ARTE und 3Sat meistens das Feld "Titel" in das Abo einbeziehen. Serienteile sind oft wie folgt durchnummeriert: (1/5), (2/5) ...
 
-Im Abofenster wird folglich das Feld"Titel" editiert: Wenn man bei nummerierten Folgen den Klammerausdruck entfernt, so dass nur der nackte Titel übrig bleibt, dann werden alle 5 Teile gefunden.
+Im Abofenster wird folglich das Feld _Titel_ editiert: Wenn man bei nummerierten Folgen den Klammerausdruck entfernt, so dass nur der nackte Titel übrig bleibt, dann werden alle 5 Teile gefunden.
 
 ##Abos anpassen oder ausschalten sowie Herunterladen von abonnierten Sendungen
 Nachdem ein Abo angelegt wurde, ist im Tab "Abos" ein Eintrag für das eben erstellte Abo ersichtlich. Von hier aus lässt sich ein Abo auch nachträglich editieren (z.B. anderer Zielordner, Suchkriterien anpassen), und zwar per Doppelklick auf den Eintrag in der Aboliste oder per Rechtsklick. (Ein anderer Zielordner wird aber nur benutzt, wenn im zugehörigen Set unter "Speicherziel" die Option "Unterordner mit Thema anlegen" (Checkbox) nicht deaktiviert wurde!)
@@ -29,4 +29,4 @@ Nach dem Einrichten eines Abos werden alle neuen Sendungen, die von den Suchkrit
 Abo-Fenster mit Kontextmenü
 Abos können "ein-" und "ausgeschaltet" werden (erster und zweiter Button in der Toolbar) und auch gelöscht werden. "Ausgeschaltete Abos" werden beim Suchen nach anstehenden Downloads nicht berücksichtigt.
 
-<a name="regex-ref">Reguläre Ausdrücke in der Suche</a>
+(#regex-ref)Reguläre Ausdrücke in der Suche
