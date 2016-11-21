@@ -1,6 +1,6 @@
 - [Überblick](http://nvie.com/files/Git-branching-model.pdf) (engl., PDF ~4MB)
 
-# `git-flow` Workflow
+# `git` Workflow
 - Features in einer eigenen Branch von `develop` entwickelt & abschließend auch wieder dorthin gemerged.
 - Hotfixes in einer eigenen Branch von `master` & anschließend ihn `master` und `develop` gemerged.
 
