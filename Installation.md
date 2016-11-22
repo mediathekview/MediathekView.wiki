@@ -90,3 +90,16 @@ brew install Caskroom/cask/mediathekview
 * Entpacken der zip-Datei an einer geeigneten Stelle, z.B. unter C:\Users\<Benutzername>\MediathekView\
 * In der entpackten Ordnerstruktur befindet sich die Programmdatei MediathekView.exe
 * Nach der Installation kann die *.zip-Datei gelöscht werden
+
+## Update
+<u>Windows:</u> Das Update von MediathekView geschieht dadurch, dass man die heruntergeladene ZIP-Datei der neuen Version in das selbe Verzeichnis entpackt, in dem sich die alte Version befindet. Anschließend kann man von der Startdatei im neuen Programmordner (z.B. "MediathekView_10") eine Desktopverknüpfung erstellen (vgl. Abschnitt oben). Bevor man den alten Programmordner (z.B. "MediathekView_3.3.0") löscht, sollte man allfällige selbst installierte Hilfsprogramme und Skripte transferieren. Die Einstellungen der vorhergehenden Programmversion werden von der neuen Version verwendet; es gibt also keinen neuen Einrichtungsdialog.
+
+<u>Mac:</u> Das Update erfolgt dadurch, dass man die neue Version von MediathekView in den Programmordner zieht, wodurch die alte ersetzt wird.
+
+<u>Portable Version:</u> Das Update erfolgt wie oben unter dem Punkt "Windows" bzw. "Mac" beschrieben. Um die bisherigen Einstellungen verwenden zu können, muss man den Ordner "Einstellungen" vom alten MV-Programmordner (z.B. "MediathekView_10") in den neuen MV-Programmordner (z.B. "MediathekView_11") kopieren. Um MediathekView Portable zu starten, muss man unter Windows zuerst wieder die Startdatei "MediathekView__Portable.exe aus dem Ordner "Portable" in den MV-Programmordner ("MediathekView_11") kopieren.
+
+## Deinstallation
+Das Programm legt nur den Ordner ".mediathek3" in den "Eigenen Dateien" respektive im Home-Verzeichnis an und speichert darin alle Einstellungen. Es werden keine weiteren Änderungen am System vorgenommen. Wird dieser Einstellungsordner und der Programmordner (z.B. "MediathekView_10" im Falle von Windows bzw. MediathekView.app im Falle von OS X) gelöscht, ist das Programm wieder komplett entfernt.
+Unter OS X ist der Ordner ".mediathek3" unsichtbar, er kann jedoch durch Eingabe (Kopieren) des folgenden Befehls im Programm Terminal (Programme/Dienstprogramme/Terminal) gelöscht werden: 
+
+    rm -R ~/.mediathek3
