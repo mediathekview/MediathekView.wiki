@@ -1,8 +1,10 @@
 # Wenn nichts geht
-Wenn das Herunterladen oder das Abspielen nicht funktioniert, besteht die einfachste Möglichkeit darin, es mit komplett neuen Einstellungen nochmals zu versuchen und dann wenn's klappt, diese – falls notwendig – Stück für Stück anzupassen.
+Wenn das Herunterladen oder das Abspielen nicht funktioniert, besteht die einfachste Möglichkeit darin, es mit komplett neuen Einstellungen nochmals zu versuchen und dann wenn's klappt, diese – falls notwendig – Stück für Stück anzupassen:
+
+![mv_einstellungen_zuruecksetzen](https://cloud.githubusercontent.com/assets/6171135/20534360/43ac243a-b0e1-11e6-884a-d525159eedfd.png)
 
 ## Einstellungen zum Abspielen/Speichern zurücksetzen
-1. Zuerst sollte kontrolliert werden, ob die aktuellste Version von VLC installiert ist:
+1. Zuerst sollte kontrolliert werden, ob die [aktuellste Version von VLC](http://www.videolan.org) installiert ist:
 1. Nun die Einstellungen zurücksetzen (Menü "Hilfe -> Hilfe und Fragen zum Programm -> Einstellungen zum Abspielen/Speichern zurücksetzen!") und im erscheinenden Dialogfeld OK drücken.
 **Achtung: Es gehen auch eigen erstellte Sets/Buttons verloren (will man das vermeiden, setzt man keine Einstellungen auf diesem Wege zurück, sondern importiert die Standardsets via _Einstellungen_ -> _Set importieren_ -> Tab _Standardset_ -> _Set anlegen_ und löscht anschliessend die alten Standardsets).**
 1. Falls das Problem behoben ist, können nun gewisse Einstellungen via _Datei_ -> _Einstellungen_ (OS X: _MediathekView_ -> _Einstellungen_) geändert werden, z.B. in welchem Verzeichnis die Sendungen gespeichert werden sollen. Falls das Problem weiterhin besteht, kann gemäss folgendem Abschnitt vorgegangen werden:
