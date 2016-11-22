@@ -4,7 +4,7 @@ Wenn das Herunterladen oder das Abspielen nicht funktioniert, besteht die einfac
 ![mv_einstellungen_zuruecksetzen](https://cloud.githubusercontent.com/assets/6171135/20534360/43ac243a-b0e1-11e6-884a-d525159eedfd.png)
 
 ## Einstellungen zum Abspielen/Speichern zurücksetzen
-1. Zuerst sollte kontrolliert werden, ob die [aktuellste Version von VLC](http://www.videolan.org) installiert ist:
+1. Zuerst sollte kontrolliert werden, ob die [aktuellste Version von VLC](www.videolan.org) installiert ist:
 1. Nun die Einstellungen zurücksetzen (Menü "Hilfe -> Hilfe und Fragen zum Programm -> Einstellungen zum Abspielen/Speichern zurücksetzen!") und im erscheinenden Dialogfeld OK drücken.
 **Achtung: Es gehen auch eigen erstellte Sets/Buttons verloren (will man das vermeiden, setzt man keine Einstellungen auf diesem Wege zurück, sondern importiert die Standardsets via _Einstellungen_ -> _Set importieren_ -> Tab _Standardset_ -> _Set anlegen_ und löscht anschliessend die alten Standardsets).**
 1. Falls das Problem behoben ist, können nun gewisse Einstellungen via _Datei_ -> _Einstellungen_ (OS X: _MediathekView_ -> _Einstellungen_) geändert werden, z.B. in welchem Verzeichnis die Sendungen gespeichert werden sollen. Falls das Problem weiterhin besteht, kann gemäss folgendem Abschnitt vorgegangen werden:
@@ -45,7 +45,7 @@ Nach dem ersten Start von MediathekView unbedingt wieder die vorherigen Sicherhe
 # Mit der richtigen Java-Version verknüpfen
 
 ## Windows
-Das ohne Installation auskommende Programm Path Editor erlaubt auf einfache Weise, Java-Programme (wie MediathekView) systemweit mit einer anderen Java-Version zu verknüpfen. Einfach auf _Add_ klicken und den Java-Pfad (z.B.: `C:\Program Files\Java\jre8\bin` oder `C:\Program Files\Java\jdk1.8.0_5\bin`) eintragen und speichern. Evtl. ist ein Abmelden und Neuanmelden am System nötig. Welche Versionen (JRE, JDK) installiert sind, zeigt ein Blick ins Verzeichnis `C:\Program Files\Java`.
+Das ohne Installation auskommende Programm [Path Editor](patheditor2.codeplex.com) erlaubt auf einfache Weise, Java-Programme (wie MediathekView) systemweit mit einer anderen Java-Version zu verknüpfen. Einfach auf _Add_ klicken und den Java-Pfad (z.B.: `C:\Program Files\Java\jre8\bin` oder `C:\Program Files\Java\jdk1.8.0_5\bin`) eintragen und speichern. Evtl. ist ein Abmelden und Neuanmelden am System nötig. Welche Versionen (JRE, JDK) installiert sind, zeigt ein Blick ins Verzeichnis `C:\Program Files\Java`.
 
 Patheditor-Settings
 
@@ -58,7 +58,7 @@ Dann "Bearbeiten" wählen und hinter den letzten Eintrag ein ";" und ohne folgen
 
 Windows_Java-Path
 
-Mehr Info zur Java-PATH-Variablen
+Mehr Info zur [Java-PATH-Variablen](docs.oracle.com/javase/tutorial/essential/environment/paths.html)
 
 ## Linux
 Folgender Befehl erlaubt einen Wechsel zwischen verschiedenen Java-Versionen (JDKs):
@@ -68,7 +68,7 @@ sudo update-alternatives --config java
 ```
 
 ## Mac
-Startet bei Mac-Usern, die mit einer Nicht-App-Version (z.B. Entwicklerversion) von MediathekView arbeiten, MediathekView trotz Installation von Java 8 (JRE 8) nicht, dann zeigt der Pfad von Java noch auf Java 6. Abhilfe schafft die Installation des Java Development Kits (JDK 8). Das Tool Java Version Changer erlaubt auf einfache Weise einen Wechsel zwischen verschiedenen Java-Verison (JDKs). Wer das JDK nicht installieren möchte, bekommt MediathekView auch nur mit der JRE zum Laufen, indem der Pfad zum Java-Binary explizit angegeben wird (Achtung: nichts für unerfahrene Benutzer!). Dazu kann man in der Startdatei `MediathekView_Mac_Start.command` mit einer zusätzlichen Zeile die Variable JAVA_HOME auf `/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home` setzen:
+Startet bei Mac-Usern, die mit einer Nicht-App-Version (z.B. Entwicklerversion) von MediathekView arbeiten, MediathekView trotz Installation von Java 8 (JRE 8) nicht, dann zeigt der Pfad von Java noch auf Java 6. Abhilfe schafft die Installation des [Java Development Kits (JDK 8)](www.oracle.com/technetwork/java/javase/downloads/index.html). Das Tool [Java Version Changer](www.guigarage.com/2013/02/change-java-version-on-mac-os) erlaubt auf einfache Weise einen Wechsel zwischen verschiedenen Java-Verison (JDKs). Wer das JDK nicht installieren möchte, bekommt MediathekView auch nur mit der JRE zum Laufen, indem der Pfad zum Java-Binary explizit angegeben wird (Achtung: nichts für unerfahrene Benutzer!). Dazu kann man in der Startdatei `MediathekView_Mac_Start.command` mit einer zusätzlichen Zeile die Variable JAVA_HOME auf `/Library/Internet Plug-Ins/JavaAppletPlugin.plugin/Contents/Home` setzen:
 
 ```
 \#!/bin/sh
@@ -83,7 +83,7 @@ fi
 cd $OLDPWD
 ```
 
-Unter OS X 10.6 ist MediathekView 3.2.1 die letzte ausführbare App-Version, da Java 7 (oder neuer) auf dieser Plattform nicht installiert werden kann.
+Unter OS X 10.6 ist MediathekView 3.2.1 die letzte ausführbare App-Version, da Java 7 (oder neuer) auf dieser Plattform [nicht installiert](www.java.com/de/download/faq/java_mac.xml#java%20available) werden kann.
 
 # Filmliste wird nicht vollständig geladen
 Eine Lösung besteht im Löschen der Filmliste, d.h. der Datei "filme.json". Diese befindet sich bei Windows und Linux im Home-Verzeichnis und zwar im Ordner ".mediathek3".
@@ -112,15 +112,15 @@ Unter Windows kann als ultima ratio versucht werden, das Programm "MediathekView
 Die besagte Meldung erscheint auch, wenn die Internetverbindung nicht aktiv ist.
 
 # Ein Hilfsprogramm (z.B. VLC) startet nicht
-In den Programmeinstellungen (Menü: _Datei_ -> _Einstellungen_ bzw. unter OS X _MediathekView_ -> _Einstellungen_) können unter _Aufzeichnen und Abspielen_ -> _Set bearbeiten_ unter _Programme_ die Pfade der Programme (z.B. VLC) angepasst/korrigiert werden. Der Pfad muss auf die ausführbare Datei zeigen (z.B. `vlc.exe`), nicht auf ein übergeordnetes Verzeichnis (z.B."Videolan"). Es wird empfohlen, die aktuelle Version von VLC zu verwenden.
+In den Programmeinstellungen (Menü: _Datei_ -> _Einstellungen_ bzw. unter OS X _MediathekView_ -> _Einstellungen_) können unter _Aufzeichnen und Abspielen_ -> _Set bearbeiten_ unter _Programme_ die Pfade der Programme (z.B. VLC) angepasst/korrigiert werden. Der Pfad muss auf die ausführbare Datei zeigen (z.B. `vlc.exe`), nicht auf ein übergeordnetes Verzeichnis (z.B."Videolan"). Es wird empfohlen, die aktuelle Version von [VLC](www.videolan.org) zu verwenden.
 Evtl. steckt hinter diesem Problem auch ein Blockieren durch ein Security-Programm.
 
 # fd://0 bei VLC
-Ein Klick auf den grünen Play-Button sollte zur Folge haben, dass die ausgewählte Sendung mit dem VLC Media Player abgespielt wird. Bei gewissen Versionen von VLC erscheint jedoch stattdessen der Eintrag `fd://0` in der Playlist von VLC. Ein Update auf die neuste Version von VLC sollte Abhilfe schaffen. Ansonsten hilft ein Doppelklick auf den Eintrag "fd://0", wodurch üblicherweise das Abspielen der Sendung erfolgt.
+Ein Klick auf den grünen Play-Button sollte zur Folge haben, dass die ausgewählte Sendung mit dem VLC Media Player abgespielt wird. Bei gewissen Versionen von VLC erscheint jedoch stattdessen der Eintrag `fd://0` in der Playlist von VLC. Ein Update auf die [neuste Version von VLC](www.videolan.org) sollte Abhilfe schaffen. Ansonsten hilft ein Doppelklick auf den Eintrag "fd://0", wodurch üblicherweise das Abspielen der Sendung erfolgt.
 
-Unter Snow Leopard (Mac OS X 10.6) muss VLC 2.0.4 (Intel 32bit) installiert werden (Stand: Januar 2013). Die Version 2.0.5 funktioniert im Zusammenspiel mit MediathekView nicht, auch die 64bit-Version von 2.0.4 funktioniert nicht.
+Unter Snow Leopard (Mac OS X 10.6) muss [VLC 2.0.4 (Intel 32bit)](sourceforge.net/projects/vlc/files/2.0.4/macosx/vlc-2.0.4-intel32.dmg/download) installiert werden (Stand: Januar 2013). Die Version 2.0.5 funktioniert im Zusammenspiel mit MediathekView nicht, auch die 64bit-Version von 2.0.4 funktioniert nicht.
 
-Um das `fd://0`-Problem bzw. einen zusätzlichen Doppelklick zu vermeiden, können Mac-User auch ein Set importieren, welches MPlayerX anstelle von VLC verwendet.
+Um das `fd://0`-Problem bzw. einen zusätzlichen Doppelklick zu vermeiden, können Mac-User auch ein Set [importieren](zdfmediathk.sourceforge.net/forum/viewtopic.php?f=1&t=581), welches MPlayerX anstelle von VLC verwendet.
 
 # Downloadfehler "403 Forbidden"
 Dieser Fehler erscheint u.a. beim Versuch, vom Ausland her Sendungen herunterzuladen, die z.B. nur innerhalb Deutschlands angesehen werden können. Solche Sendungen erkennt man oft auch an der Zeichenfolge wie "geo", "/de/" oder "dach" in der URL. Der Zugang zu solchen Sendungen wird – meist aus rechtlichen Gründen – mit Hilfe der IP-Adresse national oder auf gewisse Länder (DACH = DE-AT-CH) begrenzt (so genanntes Geoblocking).
@@ -141,7 +141,7 @@ Die erste Filmliste wird jeweils um 1:00 Uhr erstellt, ab dann wird die Liste im
 Da sich jedoch gewisse Sender (gerade am Wochenende) viel Zeit lassen, bis Sendungen in ihren Mediatheken erscheinen, kann es im Einzelfall durchaus einen Tag dauern, bis eine Sendung in der Filmliste auftaucht.
 Falls aktuelle Filme fehlen, hinterlasst bitte eine Nachricht im Forum, beschreibt euer Problem so genau wie möglich und gebt v.a. die URL an, mit welcher die betreffende Sendung auf der Website des Senders gefunden werden kann. Meistens liegt es an den Mediatheken der Sender, welche Sendungen teilweise falsch einsortiert haben oder irgendwo gelistet haben, wo MediathekView nicht sucht.
 
-Ältere Sendungen können evtl. auch via Laden einer älteren archivierten Filmliste von diesem Server heruntergeladen werden. Archiviert werden die Filmlisten (eine pro Tag) seit dem 8. März 2015. Der Import einer alten Filmliste erfolgt über die Programmeinstellungen (Menü: _Datei_ -> _Einstellungen_ bzw. unter OS X _MediathekView_ -> _Einstellungen_):
+Ältere Sendungen können evtl. auch via Laden einer älteren archivierten Filmliste von [diesem Server](87.230.15.105/archiv/) heruntergeladen werden. Archiviert werden die Filmlisten (eine pro Tag) seit dem 8. März 2015. Der Import einer alten Filmliste erfolgt über die Programmeinstellungen (Menü: _Datei_ -> _Einstellungen_ bzw. unter OS X _MediathekView_ -> _Einstellungen_):
 
 Einstellungen_alte_Filmliste_laden
 
@@ -163,7 +163,7 @@ Einstellungen_Download
 
 # Kann man die Downloadbandbreite begrenzen?
 Bis auf Sendungen des SRF und ältere WDR-Rockpalast-Sendungen lässt die Downloadgeschwindigkeit über die _Einstellungen_ –> _Allgemein_ begrenzen (vgl. Screenshot im vorigen Kapitel).
-Unter Linux kann für alle anderen Fälle, wo keine Direkt-Downloads erfolgen, sondern die Hilfsprogramme FFmpeg (Avconv) oder Flvstreamer zum Einsatz kommen, das Programm trickle verwendet werden. Der Aufruf des Flvstreamers könnte so angegeben werden:
+Unter Linux kann für alle anderen Fälle, wo keine Direkt-Downloads erfolgen, sondern die Hilfsprogramme FFmpeg (Avconv) oder Flvstreamer zum Einsatz kommen, das Programm [trickle](wiki.ubuntuusers.de/Trickle) verwendet werden. Der Aufruf des Flvstreamers könnte so angegeben werden:
 ```
 trickle -d 400 /usr/bin/flvstreamer
 ```
@@ -179,37 +179,37 @@ Will man flexibler sein, d.h. für einige Abos die HD-Auflösung wählen, für a
 Auf analoge Art kann man für Abos "Filme in niedriger Auflösung" erzwingen.
 
 # Trotz laufender Downloads wird der Ruhezustand aktiviert
-Wenn keine Tastaturangaben oder Mausbewegungen erfolgen, geht der Computer abhängig von den Systemeinstellungen früher oder später in den Ruhezustand, auch wenn in MediathekView der Download von Sendungen noch nicht abgeschlossen ist. Eine Möglichkeit dies zu verhindern, besteht natürlich darin, den Ruhezustand in den Energiespareinstellungen des Systems zu verhindern. Blöderweise muss man dann auch wieder daran denken, die Einstellungen rückgängig zu machen. Komfortabler ist der Gebrauch von externen Tools, die verhindern, dass der Computer in den Ruhezustand geht: Don't Sleep (Windows), Caffeine (OS X). "Don't Sleep" verfügt zusätzlich über einen Timer, der es erlaubt, zeitgesteuert die Blockierung aufzuheben, oder wahlweise den Rechner zu einer bestimmten Zeit herunterzufahren. Wer kein zusätzliches Programm installieren will, kann einfach einen Musik-Track bei ausgeschaltetem Ton in Endlosschleife abspielen lassen, auch dies verhindert die Aktivierung des Ruhezustands.
+Wenn keine Tastaturangaben oder Mausbewegungen erfolgen, geht der Computer abhängig von den Systemeinstellungen früher oder später in den Ruhezustand, auch wenn in MediathekView der Download von Sendungen noch nicht abgeschlossen ist. Eine Möglichkeit dies zu verhindern, besteht natürlich darin, den Ruhezustand in den Energiespareinstellungen des Systems zu verhindern. Blöderweise muss man dann auch wieder daran denken, die Einstellungen rückgängig zu machen. Komfortabler ist der Gebrauch von externen Tools, die verhindern, dass der Computer in den Ruhezustand geht: [Don't Sleep](www.softwareok.de/?Microsoft/DontSleep) (Windows), [Caffeine](lightheadsw.com/caffeine) (OS X). "Don't Sleep" verfügt zusätzlich über einen Timer, der es erlaubt, zeitgesteuert die Blockierung aufzuheben, oder wahlweise den Rechner zu einer bestimmten Zeit herunterzufahren. Wer kein zusätzliches Programm installieren will, kann einfach einen Musik-Track bei ausgeschaltetem Ton in Endlosschleife abspielen lassen, auch dies verhindert die Aktivierung des Ruhezustands.
 
 # Kann man MediathekView von einem USB-Stick starten (MediathekView Portable)?
 Ja, im Ordner "Portable" des MediathekView-Programmordners befinden sich entsprechende Startdateien (z.B. "MediathekView__Portable.exe" für Windows). Mehr Information findet sich in der Anleitung.
 Für OS X ist für den portablen Gebrauch die Nicht-App-Version (also die ZIP-Version) herunterzuladen.
 
 # FLV-Videos ohne Recodierung ins MP4-Format umwandeln
-FLV-Dateien – als Produkt eines Downloads einer Sendung – sollten nur noch in den seltensten Fällen auftreten. Falls dieses Medienformat doch auftritt, kann selbes auf allen Plattformen ohne Qualitätsverlust, aber trotzdem schnell mit FFmpeg umgewandelt werden:
-* Linux: mit dem auf FFmpeg basierenden WinFF oder auf der Kommandozeile:
+FLV-Dateien – als Produkt eines Downloads einer Sendung – sollten nur noch in den seltensten Fällen auftreten. Falls dieses Medienformat doch auftritt, kann selbes auf allen Plattformen ohne Qualitätsverlust, aber trotzdem schnell mit [FFmpeg](ffmpeg.org) umgewandelt werden:
+* Linux: mit dem auf FFmpeg basierenden [WinFF](winff.org/html_new/downloads.html) oder auf der Kommandozeile:
 ```
 ffmpeg -i input-video.flv -vcodec copy -acodec copy output-video.mp4
 ```
-* OS X: Zuerst ist die aktuellste FFmpeg-Version, dann das entzippte, auf FFmpeg basierende Droplet flv2mp4 in den Programme-Ordner zu kopieren. Durch Drag-and-drop von FLV-Dateien auf das Icon von "flv2mp4" lassen sich MP4-Dateien erzeugen. Das Droplet flv2mp4 stammt von dieser Website, welche nicht mehr in Betrieb ist.
-* Windows: mit dem auf FFmpeg basierenden WinFF und dieser zu importierenden Einstellung
+* OS X: Zuerst ist die aktuellste [FFmpeg-Version](www.osxexperts.net/ffmpeg/ffmpegexperts.html), dann das entzippte, auf FFmpeg basierende Droplet flv2mp4 in den Programme-Ordner zu kopieren. Durch Drag-and-drop von FLV-Dateien auf das Icon von "flv2mp4" lassen sich MP4-Dateien erzeugen. Das Droplet flv2mp4 stammt von dieser [Website](appdrive.net/mediathek/flv2mp4/flv2mp4.html), welche nicht mehr in Betrieb ist.
+* Windows: mit dem auf FFmpeg basierenden [WinFF](winff.org) und dieser zu importierenden Einstellung
 
 WinFF FLV-to-MP4-Settings
 
-Aufgezeichnete Sendungen lassen sich mit WinFF oder Avidemux auch in andere Formate konvertieren. Mit Avidemux lassen sich die Filme auch schneiden.
+Aufgezeichnete Sendungen lassen sich mit WinFF oder Avidemux auch in andere Formate konvertieren. Mit [Avidemux](avidemux.berlios.de) lassen sich die Filme auch schneiden.
 
 ## Direkt aus MediathekView heraus MP4-Dateien erzeugen (Windows)
 
-Es gibt für Windows auch eine Lösung, mit der direkt aus MediathekView heraus MP4-Dateien erzeugt werden. Das entsprechende Set kann man importieren:
+Es gibt für Windows auch eine Lösung, mit der direkt aus MediathekView heraus MP4-Dateien erzeugt werden. Das entsprechende Set kann man importieren:  
 Datei -> Einstellungen -> Aufzeichnen und Abspielen -> Set importieren -> Setvorlagen
 dort das "Betriebssystem" wählen und auf den Button "Vorlage von der Website laden" drücken; nun kann das Set "Set zum direkten Speichern von Flash-Videos im MPEG-4-Format" importiert werden. Dadurch werden die zwei Hilfsprogramme (ffmpeg.exe, FLV-to-MP4.exe) in den bin-Ordner von MediathekView gelegt. Die neue Funktion kann über den Button "Speichern FLV->MP4" benutzt werden (Ansicht -> Buttons anzeigen).
 
 # TS-Videos ohne Recodierung ins MP4-Format umwandeln
-TS-Dateien – als Produkt eines Downloads einer Sendung – sollten nur noch in den seltensten Fällen auftreten. Falls dieses Medienformat doch auftritt, kann selbes auf allen Plattformen ohne Qualitätsverlust, aber trotzdem schnell mit FFmpeg bzw. mit FFmpeg für OS X auf der Kommandozeile umgewandelt werden:
+TS-Dateien – als Produkt eines Downloads einer Sendung – sollten nur noch in den seltensten Fällen auftreten. Falls dieses Medienformat doch auftritt, kann selbes auf allen Plattformen ohne Qualitätsverlust, aber trotzdem schnell mit [FFmpeg](ffmpeg.org) bzw. mit [FFmpeg für OS X](www.osxexperts.net/ffmpeg/ffmpegexperts.html) auf der Kommandozeile umgewandelt werden:
 ```
 ffmpeg -i input-video.ts -vcodec copy -acodec copy -absf aac_adtstoasc output-video.mp4
 ```
-* Windows: mit dem auf ffmpeg basierenden WinFF und dieser zu importierenden Einstellung
+* Windows: mit dem auf ffmpeg basierenden [WinFF](winff.org) und dieser zu importierenden Einstellung
 
 WinFF TS-to-MP4-Settings
 
@@ -218,7 +218,7 @@ Diese Meldung kann bei der Verwendung von MediathekView 3.2.1 unter gewissen Lin
 Die aktuelle Version von MediathekView schafft Abhilfe.
 
 # Performance-Probleme unter Linux (ARM)
-Auf ARM-Prozessoren können allenfalls Performance-Probleme auftreten (träge GUI, langsamer Download von Sendungen bei einer CPU-Last von 100%). Abhilfe bringt JDK 8 für ARM-Systeme von Oracle.
+Auf ARM-Prozessoren können allenfalls [Performance-Probleme](zdfmediathk.sourceforge.net/forum/viewtopic.php?f=1&t=937) auftreten (träge GUI, langsamer Download von Sendungen bei einer CPU-Last von 100%). Abhilfe bringt [JDK 8 für ARM-Systeme](www.oracle.com/technetwork/java/javase/downloads/jdk8-arm-downloads-2187472.html) von Oracle.
 
 # Verwendung der Filmliste in einem eigenen Projekt?
 Wenn es ein privates Projekt ist, also nicht im Internet angeboten wird, gerne. Im anderen Fall, wäre eine konkrete Anfrage hilfreich.
