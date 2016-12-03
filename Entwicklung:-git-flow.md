@@ -1,9 +1,9 @@
 - [Cheatsheet][CheatSheet]
 - [Überblick](http://nvie.com/files/Git-branching-model.pdf) (engl., PDF ~4MB)
 
-# `git-flow` Workflow
+# Git Flow
+Zuerst `git-flow` installieren, die Anweisungen dazu sind im Cheatsheet aufgeführt. Im Anschluss dann für dieses Projekt initialisieren:
 ```bash
-# Installationsanweisungen findest du im Cheatsheet.
 git flow init # Alle Einstellungen auf Standard
 ```
 
