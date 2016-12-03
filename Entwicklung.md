@@ -1,7 +1,7 @@
 # Vorraussetzungen
-- Oracle JDK 8 / OpenJDK 8 + JavaFX
+- Java 8 JDK (für OpenJDK wird zusätzlich JavaFX benötigt)
 - `git`
-- [optional] `git-flow` (Toolsammlung für ein vereinfachtes Arbeiten mit Git, siehe [Cheatsheet][CheatSheet]) 
+- `git-flow` (*optional*; eine Toolsammlung für vereinfachtes Arbeiten mit Git Flow, siehe [Workflow](#workflow)) 
 
 # Code auschecken
 ```bash
@@ -18,7 +18,7 @@ Wir setzten Git Flow als Workflow ein. Wir empfehlen die dazugehörigen Tools zu
 - [[mit Tools|Entwicklung:-git-flow]] (**empfohlen**)
 - [[ohne Tools|Entwicklung:-Ohne-git-flow]]
 
-## weitergehender Allgemeiner `git`-Workflow
+## Weitergehender Allgemeiner `git`-Workflow
 - Entwickeln: Regelmäßig, am besten nach jedem baufähigen Commit, pushen.
 `git push`
 - Wenn die Entwicklung fertig ist nochmal pushen und dann Pull Request erstellen. Dann ggf. nötige Änderungen einbauen und nach erfolgreichem Merge den Branch löschen. Entweder via GitHub oder mit `git`:  
