@@ -13,7 +13,10 @@ cd MediathekView
 ```
 
 ## Workflow
-Siehe [[Entwicklung: git-flow|Entwicklung:-git-flow]] 
+Wir setzten Git Flow als Workflow ein. Wir empfehlen die dazugehörigen Tools zu verwenden. Es ist es aber auch möglich mit reinem Git arbeiten.
+
+- [[mit Tools|Entwicklung:-git-flow]] (**empfohlen**)
+- [[ohne Tools|Entwicklung:-Ohne-git-flow]]
 
 ## weitergehender Allgemeiner `git`-Workflow
 - Entwickeln: Regelmäßig, am besten nach jedem baufähigen Commit, pushen.
