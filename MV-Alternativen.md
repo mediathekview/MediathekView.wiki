@@ -34,4 +34,5 @@ Fragen zum Suchen von Video-URLs mit dieser Methode werden im MV-Forum <u>nicht<
 # Weitere Tools
 
 Analoge Funktionen wie die Firefox Entwicklerwerkzeuge decken die Firefox-Add-ons [Firebug](http://getfirebug.com) und [HttpFox](https://code.google.com/p/httpfox/) ab.
-Wem die Firefox Entwicklerwerkzeuge zu unübersichtlich sind, kann unter Windows das kostenlose Programm [Fiddler](http://www.telerik.com/download/fiddler) verwenden.
+Wem die Firefox Entwicklerwerkzeuge zu unübersichtlich sind, kann unter Windows das kostenlose Programm [Fiddler](http://www.telerik.com/download/fiddler) verwenden. 
+Für die Befehslzeile gibt es [youtube-dl](http://rg3.github.io/youtube-dl/).
