@@ -1,8 +1,8 @@
 - [Überblick](http://nvie.com/files/Git-branching-model.pdf) (engl., PDF ~4MB)
 
-# `git` Workflow
-- Features in einer eigenen Branch von `develop` entwickelt & abschließend auch wieder dorthin gemerged.
-- Hotfixes in einer eigenen Branch von `master` & anschließend ihn `master` und `develop` gemerged.
+# Git Flow
+- Features in einer eigenen Branch von `develop` entwickelt & abschließend auch wieder dorthin mergen.
+- Hotfixes in einer eigenen Branch von `master` & anschließend ihn `master` und `develop` mergen.
 
 ## Feature entwickeln
 Issue auf GitHub erstellen oder vorhandenes verwenden, z.B. #112.
