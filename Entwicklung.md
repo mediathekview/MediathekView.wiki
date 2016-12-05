@@ -1,3 +1,5 @@
+Für neue Entwickler hier ein Quickstart Guide: https://github.com/mediathekview/MediathekView/wiki/Quickstart-Guide
+
 # Vorraussetzungen
 - Java 8 JDK (für OpenJDK wird zusätzlich JavaFX benötigt)
 - `git`
