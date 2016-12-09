@@ -55,7 +55,7 @@ Anschließend kann das MediathekView Projekt als Gradle Projekt importiert werde
 ## Eclipse
 ## Netbeans
 
-Netbeans erkennt dank dem gradle Plugin wie das Projekt gebtaut wird. 
+Netbeans erkennt dank dem gradle Plugin wie das Projekt gebaut wird. 
 
 Zum bauen:
 1. Rechtsklick auf das Projekt MediathekView
@@ -86,7 +86,17 @@ Um den Rest wie das runterladen von Gradle kümmert sich der Wrapper.
 Im MediathekView Projekt ist ein task `run` hinterlegt dieser startet die Applikation. Dieser kann wie folgt gestartet werden: `./gradlew run` (Linux) `gradlew.bat run` (Windows)
 
 ### Start Argumente übergeben
-[TODO @Nicklas2751]
+
+#### Netbeans
+1. Projekt -> Recktsklick -> Eigenschaften -> Built-In Tasks
+2. "Run" auswählen
+3. Inerhit abwählen
+4. Arguments: `-Pargs=arg1,arg2,arg3` (Die Vorbelegung ersetzen)
+5. Ok
+6. Projekt -Rechtsklick -> Run
+
+#### Gradle / Konsole
+- `gradlew run -Pargs=arg1,arg2,arg3`
 
 # Debuggen der Applikation
 
@@ -113,4 +123,14 @@ Ansonten sollte z.B. der Projekt auf einem anderen Gerät im debug gestartet sei
 ### Verbinden mit IntelliJ
 
 ### Start Argumente übergeben
-[TODO @Nicklas2751]
+
+#### Netbeans
+1. Projekt -> Recktsklick -> Eigenschaften -> Built-In Tasks
+2. "Debug" auswählen
+3. Inerhit abwählen
+4. Arguments: `-Pargs=arg1,arg2,arg3` (Die Vorbelegung ersetzen)
+5. Ok
+6. Projekt -Rechtsklick -> Debug
+
+#### Gradle / Konsole
+- `gradlew debug -Pargs=arg1,arg2,arg3`
