@@ -38,7 +38,10 @@ Weitere Informationen zur Gradle Integration: https://gradle.org/eclipse/
 ## Netbeans
 In Netbeans wird folgendes Plugin für Gradle benötigt: http://plugins.netbeans.org/plugin/44510/gradle-support
 
-[TODO Ausführliche Anleitung zum importieren @Nicklas2751]
+1. Datei -> Projekt öffnen ...
+2. Im Projekt öffnen Dialog den Ordner welcher die mit git geklonten Projekte beinhaltet öffnen
+3. Alle MediathekView Projekte mit gedrückter Strg Taste auswählen (für Mac: Command statt Strg)
+4. Projekt öffnen
 
 ## InteliJ
 InteliJ liefert von Haus aus eine Gradle integration mit. Diese muss allerdings evtl erst noch aktiviert werden.
@@ -51,6 +54,13 @@ Anschließend kann das MediathekView Projekt als Gradle Projekt importiert werde
 
 ## Eclipse
 ## Netbeans
+
+Netbeans erkennt dank dem gradle Plugin wie das Projekt gebtaut wird. 
+
+Zum bauen:
+1. Rechtsklick auf das Projekt MediathekView
+2. Build
+
 ## IntelliJ
 
 # Ausführen von Gradle
@@ -68,6 +78,9 @@ Um den Rest wie das runterladen von Gradle kümmert sich der Wrapper.
 
 ## Eclipse
 ## Netbeans
+1. Rechtsklick auf das Projekt z.B. MediathekView
+2. Run
+
 ## IntelliJ
 ## Gradle
 Im MediathekView Projekt ist ein task `run` hinterlegt dieser startet die Applikation. Dieser kann wie folgt gestartet werden: `./gradlew run` (Linux) `gradlew.bat run` (Windows)
@@ -79,6 +92,9 @@ Im MediathekView Projekt ist ein task `run` hinterlegt dieser startet die Applik
 
 ## Eclipse
 ## Netbeans
+1. Rechtsklick auf das Projekt z.B. MediathekView
+2. Debug
+
 ## IntelliJ
 ## Gradle + Debugger
 Im MediathekView Projekt ist ein task `debug` hinterlegt dieser startet die Applikation für einen Debugger auf dem Port `5005`. Dieser kann wie folgt gestartet werden: `./gradlew debug` (Linux) `gradlew.bat debug` (Windows)
@@ -88,6 +104,12 @@ Auf diesen Port kann sich nun mit einem Debugger verbunden werden. Die IDEs brin
 
 ### Verbinden mit Eclipse
 ### Verbinden mit Netbeans
+Der Debug von Netbeans nutzt automatisch die Debug socket verbindung.
+
+Ansonten sollte z.B. der Projekt auf einem anderen Gerät im debug gestartet sein und man möchte sich verbinden:
+1. Debuggen -> Debugger anhängen...
+2. Port und host eintragen
+3. Ok
 ### Verbinden mit IntelliJ
 
 ### Start Argumente übergeben
