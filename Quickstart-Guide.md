@@ -58,6 +58,7 @@ Anschließend kann das MediathekView Projekt als Gradle Projekt importiert werde
 Netbeans erkennt dank dem gradle Plugin wie das Projekt gebaut wird. 
 
 Zum bauen:
+
 1. Rechtsklick auf das Projekt MediathekView
 2. Build
 
