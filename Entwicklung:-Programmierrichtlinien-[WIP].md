@@ -2,6 +2,20 @@
 Diese Wiki-Seite ist im Status WIP (Work in Progress).
 
 ## Code-Stil
+Es wird der [Google Java Style](https://google.github.io/styleguide/javaguide.html) genutzt. 
+
+Warum der Google-Stil? Nun, er ist einer der wenigen Java-Styles, der nicht nur teilweise, sondern durchgängig (d.h. in ziemlich allen Belangen) definiert wurde. Daneben wurde er auf Lesbarkeit optimiert, und nicht auf althergebrachte Probleme. Tabs haben etwa den Vorteil, individuell einstellbar zu sein und brauchen weniger Platz. Das Problem bei Tabs entsteht aber letztlich bei der Ausrichtung (nicht Einrückung, sondern alles nach dem ersten Zeichen). Daneben ist das Argument, dass ein Tab nur ein Byte einnimmt, heutzutage nicht mehr sehr wesentlich.
+
+Bleibt die Frage, warum mit zwei (2) Spaces eingerückt wird. Die Frage ist einfach zu beantworten: Wesentliche Elemente stehen untereinander.
+
+```java
+if (condition) {
+  doThis();
+} else {
+  doThat();
+}
+```
+
 
 ### Einrückung und Klammern
 Es wird der [Google Java Style](https://google.github.io/styleguide/javaguide.html) genutzt. Das heißt im Wesentlichen:
@@ -19,8 +33,19 @@ Folgende **Änderungen** sind vorzunehmen:
 
 Zum Thema else: Oft kann man `else` vermeiden, indem man etwa mit `Preconditions` und/oder frühen `if`-Abfragen auf negativ-Bedingungen aus der Methode herausspringt. Der eigentliche Code steht dann wieder auf der Haupt-Einrückungsebene.
 
+
+### Zeilenumbrüche / Leere Zeilen
+Folgende leere Zeilen werden eingefügt:
+* Vor einem `return`
+  * Ausnahme: Es ist das einzige Statements eines Blockes (`{ return; }`).
+* Vor einem `if` und nach der schließenden Klammer `}`.
+* Genauso bei `for`, `catch` und `while`.
+* Variablen oder ähnliche Statements können nach Bedarf durch Leerzeilen visuell gruppiert werden.
+
+
 ### Speichern und Ändern von Code
 Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nötigste zu reduzieren.
+
 
 ### Pakete
 * Neue Pakete werden unter `de.mediathekview` angelegt.
