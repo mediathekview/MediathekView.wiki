@@ -1,0 +1,49 @@
+## Status: Vorschlag
+Diese Wiki-Seite ist im Status WIP (Work in Progress).
+
+## Code-Stil
+
+### Einrückung und Klammern
+Es wird der [Google Java Style](https://google.github.io/styleguide/javaguide.html) genutzt. 
+
+Folgende **Änderungen** sind vorzunehmen:
+* Special Imports: Hier kommen die Projekteigenen Pakete hin.
+* Zeilenlänge: Wird von 100 auf 140 Erweitert.
+
+### Speichern und Ändern von Code
+Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nötigste zu reduzieren.
+
+### Exceptions
+* Checked exceptions (`extends Exception`) werden nur mit Begründung genutzt. Ansonsten werden unchecked exceptions genutzt (`extends RuntimeException`).
+* In einer Methode geworfene `RuntimeException`s werden nicht deklariert, nur dokumentiert per JavaDoc.
+* Die Exceptions `RuntimeException`, `Error` und `Throwable` werden nicht gefangen, da sonst auch `OutOfMemory` etc. gefangen werden könnten. Legacy-Code ist gesondert zu kennzeichnen.
+
+### `null` etc.
+* Eine Methode gibt niemals `null` zurück. Ausnahmen sind alter Code.
+* Besondere Fälle müssen mit `@Nullable` annotiert werden. Javadoc ist dazu erforderlich.
+* Im Zweifel ist zu Prüfen, ob `Optional` oder eine eigene Klasse mit einem "leeren" Status besser geeignet ist.
+* Gibt eine Methode eine `Collection` zurück, darf ebenfalls niemals `null` zurückgegeben werden. Bei keinen Ergebnissen gibt es eine leere Liste, bei Fehlern eine abgeleitete `RuntimeException`.
+* Parameter sollten nicht `null`able sein. Ausnahmen werden gekennzeichnet.
+* Jede Methode sollte etwa mit Google Guava o.ä. mittels `Preconditions.checkNotNull()` den Status einer Variable prüfen.
+
+### Value-Objekte
+* Lombok oder [Immutables](https://immutables.github.io/)?
+
+### Sprache
+Die Kommentarsprache ist Deutsch|Englisch **[TBD]**.
+
+### Javadoc
+* An jeder public-Methode steht Javadoc.
+* An `@Override`-Methoden steht kein Javadoc. Auch kein IDE-Generiertes `@see` oder `inheritdoc`, und erst recht kein `non-javadoc`.
+* Parameter werden beschrieben.
+* `RuntimeException`s, die in genau **dieser** Methode geworfen werden, werden an Javadoc annotiert, aber nicht deklariert.
+
+## Code-Analyse 
+
+### Findbugs
+Es werden Findbugs, [findbugs-contrib](http://fb-contrib.sourceforge.net/) und [Findbugs-Security](https://find-sec-bugs.github.io/) genutzt.
+Es werden alle Analysen eingeschaltet, mit Ausnahmen von: 
+* CRLF Injection
+
+### PMD
+* Es werden keine Controversial-Prüfungen eingeschaltet.
