@@ -29,6 +29,9 @@ Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nö
 * etc.
 * Das ist für das Logging und für das Veröffentlichen nach Maven von Bedeutung.
 
+### Klassennamen
+* Statt `HTMLDriver` schreibt man nach Google-Konvention `HtmlDriver`. Statt `ZDFConnector` entsprechend `ZdfConnector`.
+
 ### Exceptions
 * Checked exceptions (`extends Exception`) werden nur mit Begründung genutzt. Ansonsten werden unchecked exceptions genutzt (`extends RuntimeException`).
 * In einer Methode geworfene `RuntimeException`s werden nicht deklariert, nur dokumentiert per JavaDoc.
@@ -82,3 +85,6 @@ Es werden alle Analysen eingeschaltet, mit Ausnahmen von:
 * Ist **absolut** ausgeschlossen, dass der Block nicht erreicht wird, loggt man im Level Trace.
 * Der Logger wird immer so definiert: `private static final Logger LOG = LoggerFactory.getLogger(Class.class);`.
 * Das Logging-Framework ist slf4j, damit das Backend (log4j, logback, usw.) bei Bedarf gewechselt werden kann.
+
+## Tests
+Für jeden gelösten Issue sollte ein JUnit-Test existieren.
