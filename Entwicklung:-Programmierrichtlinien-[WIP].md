@@ -17,6 +17,8 @@ Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nö
 * Checked exceptions (`extends Exception`) werden nur mit Begründung genutzt. Ansonsten werden unchecked exceptions genutzt (`extends RuntimeException`).
 * In einer Methode geworfene `RuntimeException`s werden nicht deklariert, nur dokumentiert per JavaDoc.
 * Die Exceptions `RuntimeException`, `Error` und `Throwable` werden nicht gefangen, da sonst auch `OutOfMemory` etc. gefangen werden könnten. Legacy-Code ist gesondert zu kennzeichnen.
+* Wird die Exception gefangen und weitergeworfen, muss als Parameter der neuen Exception auch die alte Exception mitgegeben werden. Ein "vergessen" der History ist nicht erlaubt.
+* Wird die Exception nicht weitergeworfen, so ist ein Logging erforderlich (s.u.).
 * Literatur:
  * <http://literatejava.com/exceptions/checked-exceptions-javas-biggest-mistake/>
  * <https://testing.googleblog.com/2009/09/checked-exceptions-i-love-you-but-you.html>
@@ -58,3 +60,9 @@ Es werden alle Analysen eingeschaltet, mit Ausnahmen von:
 
 ### PMD
 * Es werden keine Controversial-Prüfungen eingeschaltet.
+
+## Logging
+* Wird eine Exception nicht weitergeworfen, muss sie geloggt werden.
+* Ist **absolut** ausgeschlossen, dass der Block nicht erreicht wird, loggt man im Level Trace.
+* Der Logger wird immer so definiert: `private static final Logger LOG = LoggerFactory.getLogger(Class.class);`.
+* Das Logging-Framework ist slf4j, damit das Backend (log4j, logback, usw.) bei Bedarf gewechselt werden kann.
