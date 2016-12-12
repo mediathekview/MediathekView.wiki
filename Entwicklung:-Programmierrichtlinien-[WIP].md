@@ -17,6 +17,9 @@ Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nö
 * Checked exceptions (`extends Exception`) werden nur mit Begründung genutzt. Ansonsten werden unchecked exceptions genutzt (`extends RuntimeException`).
 * In einer Methode geworfene `RuntimeException`s werden nicht deklariert, nur dokumentiert per JavaDoc.
 * Die Exceptions `RuntimeException`, `Error` und `Throwable` werden nicht gefangen, da sonst auch `OutOfMemory` etc. gefangen werden könnten. Legacy-Code ist gesondert zu kennzeichnen.
+* Literatur:
+ * <http://literatejava.com/exceptions/checked-exceptions-javas-biggest-mistake/>
+ * <https://testing.googleblog.com/2009/09/checked-exceptions-i-love-you-but-you.html>
 
 ### `null` etc.
 * Eine Methode gibt niemals `null` zurück. Ausnahmen sind alter Code.
@@ -26,18 +29,25 @@ Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nö
 * Parameter sollten nicht `null`able sein. Ausnahmen werden gekennzeichnet.
 * Jede Methode sollte etwa mit Google Guava o.ä. mittels `Preconditions.checkNotNull()` den Status einer Variable prüfen.
 * Optional ist nicht `Serializable`. Als Feld kann es also mitunter nicht genutzt werden. Stattdessen sollten dann ggf. eigene Klassen verwendet werden.
+* Literatur:
+ * <https://github.com/google/guava/wiki/UsingAndAvoidingNullExplained>
+ * <https://dzone.com/articles/java-8-optional-avoid-null-and>
+
 
 ### Value-Objekte
 * Lombok oder [Immutables](https://immutables.github.io/)?
 
+
 ### Sprache
 Die Kommentarsprache ist Deutsch|Englisch **[TBD]**.
+
 
 ### Javadoc
 * An jeder public-Methode steht Javadoc.
 * An `@Override`-Methoden steht kein Javadoc. Auch kein IDE-Generiertes `@see` oder `inheritdoc`, und erst recht kein `non-javadoc`.
 * Parameter werden beschrieben.
 * `RuntimeException`s, die in genau **dieser** Methode geworfen werden, werden an Javadoc annotiert, aber nicht deklariert.
+
 
 ## Code-Analyse 
 
