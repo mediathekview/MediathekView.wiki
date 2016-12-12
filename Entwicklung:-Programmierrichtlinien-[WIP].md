@@ -25,6 +25,7 @@ Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nö
 * Gibt eine Methode eine `Collection` zurück, darf ebenfalls niemals `null` zurückgegeben werden. Bei keinen Ergebnissen gibt es eine leere Liste, bei Fehlern eine abgeleitete `RuntimeException`.
 * Parameter sollten nicht `null`able sein. Ausnahmen werden gekennzeichnet.
 * Jede Methode sollte etwa mit Google Guava o.ä. mittels `Preconditions.checkNotNull()` den Status einer Variable prüfen.
+* Optional ist nicht `Serializable`. Als Feld kann es also mitunter nicht genutzt werden. Stattdessen sollten dann ggf. eigene Klassen verwendet werden.
 
 ### Value-Objekte
 * Lombok oder [Immutables](https://immutables.github.io/)?
