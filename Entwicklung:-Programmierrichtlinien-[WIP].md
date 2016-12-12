@@ -4,14 +4,30 @@ Diese Wiki-Seite ist im Status WIP (Work in Progress).
 ## Code-Stil
 
 ### Einrückung und Klammern
-Es wird der [Google Java Style](https://google.github.io/styleguide/javaguide.html) genutzt. 
+Es wird der [Google Java Style](https://google.github.io/styleguide/javaguide.html) genutzt. Das heißt im Wesentlichen:
+* Klammern auf gleicher Ebene.
+* Einrückung: Zwei Spaces. Keine Tabs.
+* Konstanten (`static final`) an den Anfang, in Großbuchstaben.
+* `null` wird nicht genutzt.
+* Imports werden alfabetisch sortiert. Ausnahme sind die Projekteigenen Klassen -- die stehen am Anfang.
+* `else` ist zu vermeiden.
+* Es sind nicht mehr als drei Einrückungsebenen zu nutzen (kein zu tiefes verschachteln von `if`/`for`/`while` etc.).
 
 Folgende **Änderungen** sind vorzunehmen:
 * Special Imports: Hier kommen die Projekteigenen Pakete hin.
 * Zeilenlänge: Wird von 100 auf 140 Erweitert.
 
+Zum Thema else: Oft kann man `else` vermeiden, indem man etwa mit `Preconditions` und/oder frühen `if`-Abfragen auf negativ-Bedingungen aus der Methode herausspringt. Der eigentliche Code steht dann wieder auf der Haupt-Einrückungsebene.
+
 ### Speichern und Ändern von Code
 Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nötigste zu reduzieren.
+
+### Pakete
+* Neue Pakete werden unter `de.mediathekview` angelegt.
+* `msearch`-Pakete unter `de.mediathekview.msearch`.
+* `mserver`-Pakete unter `de.mediathekview.mserver`.
+* etc.
+* Das ist für das Logging und für das Veröffentlichen nach Maven von Bedeutung.
 
 ### Exceptions
 * Checked exceptions (`extends Exception`) werden nur mit Begründung genutzt. Ansonsten werden unchecked exceptions genutzt (`extends RuntimeException`).
