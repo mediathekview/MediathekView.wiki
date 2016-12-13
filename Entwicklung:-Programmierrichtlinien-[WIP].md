@@ -58,7 +58,7 @@ Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nö
 * Statt `HTMLDriver` schreibt man nach Google-Konvention `HtmlDriver`. Statt `ZDFConnector` entsprechend `ZdfConnector`.
 
 ### Exceptions
-* Checked exceptions (`extends Exception`) werden nur mit Begründung genutzt. Ansonsten werden unchecked exceptions genutzt (`extends RuntimeException`). (Anmerkung Nicklas2751: Ich würde diesen Punk raus nehmen. Exceptions sind m.M ein wichtiges Instrument in Java um andere Klassen zur Fehlerbehandlung zu zwingen und nicht direkt die ganze Applikation durch eine RuntimeException zu beenden. Für den Anwender ist es z.B. angenehmer wenn er bei einem Fehler einen Hinweis bekommt statt, dass das Programm einfach abstürzt. Allgemein eher wenn eine Exception nötig ist dann bitte eine checked Exception die kann man behandlen und entsprechend einfach loggen oder dem User, wenn nötigt, einen Hinweis anzeigen.)
+* Checked exceptions (`extends Exception`) werden nur mit Begründung genutzt. Ansonsten werden unchecked exceptions genutzt (`extends RuntimeException`). (Anmerkung Nicklas2751: Ich würde diesen Punk raus nehmen. Exceptions sind m.M ein wichtiges Instrument in Java um andere Klassen zur Fehlerbehandlung zu zwingen und nicht direkt die ganze Applikation durch eine RuntimeException zu beenden. Für den Anwender ist es z.B. angenehmer wenn er bei einem Fehler einen Hinweis bekommt statt, dass das Programm einfach abstürzt. Allgemein eher wenn eine Exception nötig ist dann bitte eine checked Exception die kann man behandlen und entsprechend einfach loggen oder dem User, wenn nötigt, einen Hinweis anzeigen. Und das Argument wegen java 8 und lambdass, lambdsas sind sehr mächtig aber auch eine gefahr für clean code m.M. nach sollten diese nur für kleine, einfache Aufgben eingesetzt werden und damit fällt auch das Argument weg, dass Exceptions funktionale Programmierung da das funktionale nur in geringen MAße genutzt werden sollte.)
 * In einer Methode geworfene `RuntimeException`s werden nicht deklariert, nur dokumentiert per JavaDoc.
 * Die Exceptions `RuntimeException`, `Error` und `Throwable` werden nicht gefangen, da sonst auch `OutOfMemory` etc. gefangen werden könnten. Legacy-Code ist gesondert zu kennzeichnen.
 * Wird die Exception gefangen und weitergeworfen, muss als Parameter der neuen Exception auch die alte Exception mitgegeben werden. Ein "vergessen" der History ist nicht erlaubt.
@@ -66,6 +66,9 @@ Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nö
 * Literatur:
  * <http://literatejava.com/exceptions/checked-exceptions-javas-biggest-mistake/>
  * <https://testing.googleblog.com/2009/09/checked-exceptions-i-love-you-but-you.html>
+
+### Funktionale Programmierung mit Lambdas und co
+Mit Java 8 sind Lambdas und co gekommen wodurch es möglich ist einige dinge zu verkürzen und zu beschleunigen. Diese Möglichkeit der funktionalen Entwicklung sollte auch für genau das genutzt werden. Beschleunigung und Verkürzung. Z.B. zum schnellen und kurzen sortieren einer Liste. Größere Aufgaben sollten nicht funktional umgesetzt werden da dies u.a. die Lesbarkeit drastisch verschlechter. Also kein aufruf von komplexen Methoden o.ä. innerhalb von Lambdas und co.
 
 ### `null` etc.
 * Eine Methode gibt niemals `null` zurück. Ausnahmen sind alter Code.
