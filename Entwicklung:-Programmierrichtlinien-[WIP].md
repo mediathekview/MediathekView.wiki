@@ -58,7 +58,7 @@ Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nö
 * Statt `HTMLDriver` schreibt man nach Google-Konvention `HtmlDriver`. Statt `ZDFConnector` entsprechend `ZdfConnector`.
 
 ### Exceptions
-* Checked exceptions (`extends Exception`) werden nur mit Begründung genutzt. Ansonsten werden unchecked exceptions genutzt (`extends RuntimeException`).
+* Checked exceptions (`extends Exception`) werden nur mit Begründung genutzt. Ansonsten werden unchecked exceptions genutzt (`extends RuntimeException`). (Anmerkung Nicklas2751: Ich würde diesen Punk raus nehmen. Exceptions sind m.M ein wichtiges Instrument in Java um andere Klassen zur Fehlerbehandlung zu zwingen und nicht direkt die ganze Applikation durch eine RuntimeException zu beenden. Für den Anwender ist es z.B. angenehmer wenn er bei einem Fehler einen Hinweis bekommt statt, dass das Programm einfach abstürzt. Allgemein eher wenn eine Exception nötig ist dann bitte eine checked Exception die kann man behandlen und entsprechend einfach loggen oder dem User, wenn nötigt, einen Hinweis anzeigen.)
 * In einer Methode geworfene `RuntimeException`s werden nicht deklariert, nur dokumentiert per JavaDoc.
 * Die Exceptions `RuntimeException`, `Error` und `Throwable` werden nicht gefangen, da sonst auch `OutOfMemory` etc. gefangen werden könnten. Legacy-Code ist gesondert zu kennzeichnen.
 * Wird die Exception gefangen und weitergeworfen, muss als Parameter der neuen Exception auch die alte Exception mitgegeben werden. Ein "vergessen" der History ist nicht erlaubt.
