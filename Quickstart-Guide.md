@@ -32,6 +32,7 @@ git clone https://github.com/mediathekview/MediathekView.git
 In Eclipse wird für Gradle das folgende Plugin benötigt:
 http://projects.eclipse.org/projects/tools.buildship
 
+
 Pro Projekt (mindestens MSearch (lib) + MServer oder MediathekView):
 1. Datei -> Import -> Gradle
 2. Ordner mit den darin enthaltenen git Ordnern auswählen
