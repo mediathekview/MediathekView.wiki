@@ -61,10 +61,8 @@ Anschließend kann das MediathekView Projekt als Gradle Projekt importiert werde
 
 Pro Projekt:
 
-1. Rechtsklick -> Run as -> Run configurations ...
-2. Gradle -> New (Icon)
-3. "Gradle Tasks:" -> "build"
-4. "Woking Directory" -> "Workspace..." -> Projekt auswählen
+1. Gradle Tasks
+2. Projekt -> "build" -> "build"
 
 ## Netbeans
 
