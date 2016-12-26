@@ -23,7 +23,7 @@ Zuerst sollten wir die drei Hauptprojekte auschecken (Die Platzhalter in den eck
 git --gloabl user.name "[Username]"
 git --global user.email "[Mail-Adresse]"
 git clone https://github.com/mediathekview/MSearch.git
-git clone https://github.com/mediathekview/MServer.git
+git clone https://gitthub.com/mediathekview/MServer.git
 git clone https://github.com/mediathekview/MediathekView.git
 ```
 
@@ -58,6 +58,14 @@ Anschließend kann das MediathekView Projekt als Gradle Projekt importiert werde
 # Erster Build mit der IDE
 
 ## Eclipse
+
+Pro Projekt:
+
+1. Rechtsklick -> Run as -> Run configurations ...
+2. Gradle -> New (Icon)
+3. "Gradle Tasks:" -> "build"
+4. "Woking Directory" -> "Workspace..." -> Projekt auswählen
+
 ## Netbeans
 
 Netbeans erkennt dank dem gradle Plugin wie das Projekt gebaut wird. 
