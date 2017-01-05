@@ -85,7 +85,7 @@ Es müssen noch folgende Pakete nachinstalliert werden: vlc, flvstreamer und lib
 ```
 sudo apt-get install vlc flvstreamer libav-tools
 ```
-MediathekView kann durch einen Doppelklick auf `MediathekView__Linux.sh` gestartet werden (dafür muss im Dateimanager zuerst eingestellt werden: _Einstellungen_ -> _Verhalten_ -> _Ausführbare Textdateien_ Jedes Mal nachfragen").
+MediathekView kann durch einen Doppelklick auf `MediathekView.sh` gestartet werden (dafür muss im Dateimanager zuerst eingestellt werden: _Einstellungen_ -> _Verhalten_ -> _Ausführbare Textdateien_ Jedes Mal nachfragen").
 
 Beim ersten Start muss für ffmpeg /usr/bin/avconv ausgewählt werden.
 
@@ -96,7 +96,7 @@ Mit gedit eine Datei mit folgendem Inhalt im Programmordner anlegen (z.B. mv.des
 [Desktop Entry]
 Name=MV
 GenericName=MediathekView
-Exec=/home/BENUTZERNAME/PROGRAMMORDNER/MediathekView__Linux.sh
+Exec=/home/BENUTZERNAME/PROGRAMMORDNER/MediathekView.sh
 Icon=/home/BENUTZERNAME/PROGRAMMORDNER/Info/MediathekView.png
 Terminal=false
 Type=Application
@@ -116,7 +116,7 @@ Es müssen noch folgende Pakete nachinstalliert werden: default-jre, openjfx, vl
 ```
 sudo apt-get install default-jre openjfx vlc flvstreamer ffmpeg
 ```
-MediathekView kann durch einen Doppelklick auf `MediathekView__Linux.sh` gestartet werden (dafür muss im Dateimanager zuerst eingestellt werden: _Einstellungen_ -> _Verhalten_ -> _Ausführbare Textdateien_: Jedes Mal nachfragen").
+MediathekView kann durch einen Doppelklick auf `MediathekView.sh` gestartet werden (dafür muss im Dateimanager zuerst eingestellt werden: _Einstellungen_ -> _Verhalten_ -> _Ausführbare Textdateien_: Jedes Mal nachfragen").
 
 Einen Menüpunkt kann man sich so anlegen:
 Mit gedit eine Datei mit folgendem Inhalt im Programmordner anlegen (z.B. mv.desktop):
@@ -125,7 +125,7 @@ Mit gedit eine Datei mit folgendem Inhalt im Programmordner anlegen (z.B. mv.des
 [Desktop Entry]
 Name=MV
 GenericName=MediathekView
-Exec=/home/BENUTZERNAME/PROGRAMMORDNER/MediathekView__Linux.sh
+Exec=/home/BENUTZERNAME/PROGRAMMORDNER/MediathekView.sh
 Icon=/home/BENUTZERNAME/PROGRAMMORDNER/Info/MediathekView.png
 Terminal=false
 Type=Application
@@ -154,7 +154,7 @@ Einen Menüpunkt kann man sich so anlegen:
 
 * rechte Maus aufs Menü -> _Menüeinträge bearbeiten_ oder _Anwendungen bearbeiten_
 * z.B. das Menü Multimedia auswählen und dann mit neues Element einen neuen Eintrag anlegen
-* als "Name" z.B. _MediathekView_ und als Command die Startdatei `MediathekView__Linux.sh` im Programmordner auswählen. Mit einem Klick aufs Icon kann auch das ausgewählt werden (im Programmordner -> Infos liegen Icons).
+* als "Name" z.B. _MediathekView_ und als Command die Startdatei `MediathekView.sh` im Programmordner auswählen. Mit einem Klick aufs Icon kann auch das ausgewählt werden (im Programmordner -> Infos liegen Icons).
 
 Mit einem Klick der rechten Maus auf den neuen Menüpunkt und dann zur Arbeitsfläche hinzufügen oder einfach mit der Maus auf den Desktop ziehen, kann man auch einen Startbutton auf dem Desktop anlegen.
 
@@ -163,13 +163,13 @@ Mit einem Klick der rechten Maus auf den neuen Menüpunkt und dann zur Arbeitsfl
 Zum Installieren von Paketen wird am besten synaptic verwendet.
 Diese fehlenden Pakete müssen nachinstalliert werden: openjfx, vlc, flvstreamer und ffmpeg.
 
-MediathekView kann durch einen Klick auf MediathekView__Linux.sh gestartet werden.
+MediathekView kann durch einen Klick auf MediathekView.sh gestartet werden.
 
 Einen Menüpunkt kann man sich so anlegen:
 
 * rechte Maus aufs _Menü_ -> _Anwendungen bearbeiten_
 * z.B. das Memü Multimedia auswählen und dann mit neues Element einen neuen Eintrag anlegen
-* als "Name" z.B. _MediathekView_ und als Command die Startdatei `MediathekView__Linux.sh` im Programmordner auswählen. Mit einem Klick aufs Icon kann auch das ausgewählt werden (im Programmordner -> Infos liegen Icons).
+* als "Name" z.B. _MediathekView_ und als Command die Startdatei `MediathekView.sh` im Programmordner auswählen. Mit einem Klick aufs Icon kann auch das ausgewählt werden (im Programmordner -> Infos liegen Icons).
 
 Mit einem Klick der rechten Maus auf den neuen Menüpunkt und dann zur Arbeitsfläche hinzufügen oder einfach mit der Maus auf den Desktop ziehen, kann man auch einen Startbutton auf dem Desktop anlegen.
 
@@ -190,7 +190,7 @@ auswählen.
 
 Folgende Pakete müssen dann noch nachinstalliert werden: VLC, flvstreamer, ffmpeg.
 
-MediathekView kann durch einen Doppelklick auf `MediathekView__Linux.sh` gestartet werden (dafür muss im Dateimanager zuerst eingestellt werden: _Einstellungen_ -> _Verhalten_ -> _Ausführbare Textdateien_: Jedes Mal nachfragen).
+MediathekView kann durch einen Doppelklick auf `MediathekView.sh` gestartet werden (dafür muss im Dateimanager zuerst eingestellt werden: _Einstellungen_ -> _Verhalten_ -> _Ausführbare Textdateien_: Jedes Mal nachfragen).
 
 Zum Anlegen eines Starters eine ".desktop" Datei (z.B. mv.desktop) im Ordner (im Benutzerverzeichnis): `~/.local/share/applications` anlegen, diese Datei einmal doppelklicken und als vertrauenswürdig markieren. Mit einem Klick aufs Icon kann auch das ausgewählt werden (im Programmordner -> Infos liegen Icons).
 
@@ -198,7 +198,7 @@ Zum Anlegen eines Starters eine ".desktop" Datei (z.B. mv.desktop) im Ordner (im
 [Desktop Entry]
 Name=MV
 GenericName=MediathekView
-Exec=/home/BENUTZERNAME/PROGRAMMORDNER/MediathekView__Linux.sh
+Exec=/home/BENUTZERNAME/PROGRAMMORDNER/MediathekView.sh
 Icon=/home/BENUTZERNAME/PROGRAMMORDNER/info/MediathekView.png
 Terminal=false
 Type=Application
@@ -221,13 +221,13 @@ und dann aktivieren mit:
 update-alternatives --config java
 ```
 
-MediathekView kann durch einen Klick auf MediathekView__Linux.sh gestartet werden.
+MediathekView kann durch einen Klick auf MediathekView.sh gestartet werden.
 
 Einen Menüpunkt kann man sich so anlegen:
 
 * rechte Maus aufs Menü->Menüeinträge bearbeiten
 * z.B. das Memü Multimedia auswählen und dann mit neues Element einen neuen Eintrag anlegen
-* als "Name" z.B. MediathekView und als Command die Startdatei MediathekView__Linux.sh im Programmordner auswählen. Mit einem Klick aufs Icon kann auch das ausgewählt werden (im Programmordner -> Infos liegen Icons).
+* als "Name" z.B. MediathekView und als Command die Startdatei MediathekView.sh im Programmordner auswählen. Mit einem Klick aufs Icon kann auch das ausgewählt werden (im Programmordner -> Infos liegen Icons).
 
 Mit einem Klick der rechten Maus auf den neuen Menüpunkt und dann zur Arbeitsfläche hinzufügen kann man auch einen Startbutton auf dem Desktop anlegen.
 
@@ -242,7 +242,7 @@ sudo apt-get update
 sudo apt-get install vlc ffmpeg flvstreamer chromium
 ```
 
-MediathekView kann durch einen Doppelklick auf MediathekView__Linux.sh (und dann "Ausführen" auswählen) gestartet werden.
+MediathekView kann durch einen Doppelklick auf MediathekView.sh (und dann "Ausführen" auswählen) gestartet werden.
 
 Einen Starter auf dem Desktop kann man sich so anlegen:
 Rechte Maus auf dem Desktop -> Neu -> Leere Datei und als Namen dann z.B. "mv.desktop" eingeben. Dann die Datei mit der rechten Maus -> TextEditor öffnen und Folgendes eingeben:
@@ -254,7 +254,7 @@ Type=Application
 Name=Mediathek
 Name[de_DE]=Mediathek
 Icon=/home/pi/PFAD_ZUM_PROGRAMM/Info/MediathekView.svg
-Exec=/home/pi/PFAD_ZUM_PROGRAMM/MediathekView__Linux.sh
+Exec=/home/pi/PFAD_ZUM_PROGRAMM/MediathekView.sh
 Comment[de_DE]=MediathekView
 StartupNotify=true
 ```
