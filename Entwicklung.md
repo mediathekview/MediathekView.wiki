@@ -10,7 +10,6 @@ Für neue Entwickler hier ein Quickstart Guide: https://github.com/mediathekview
 mkdir mediathekview
 cd mediathekview
 git clone https://github.com/mediathekview/MediathekView.git
-git clone https://github.com/mediathekview/MSearch.git
 cd MediathekView
 ```
 
