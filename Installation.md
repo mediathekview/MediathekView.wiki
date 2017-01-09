@@ -27,7 +27,7 @@ su -c "yum install java-1.8.0-openjdk"
 Unter <https://java.com> stehen Installationspakete für Java zum Download bereit. Für Anwender ist die Standardversion von Java (JRE - Java Runtime Environment) ab Version 8 ausreichend.
 
 ## macOS / OSX
-Unter <https://java.com> stehen Installationspakete für Java zum Download bereit. Für Anwender ist die Standardversion von Java (JRE - Java Runtime Environment) ab Version 8 ausreichend.
+Die Mac-Version bringt eine JRE mit.
 
 # Vorraussetzungen - Video Player
 Um die Dateien aus der Mediathek abzuspielen ist ein Video Player notwendig.
