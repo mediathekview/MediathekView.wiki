@@ -42,7 +42,7 @@ cd MediathekView
 ```
 
 # Entwicklung mit Netbeans
-* Verzeichnisse `MSearch` und `MediathekView` mit Netbeans öffnen
+* Verzeichnisse `MLib` und `MediathekView` mit Netbeans öffnen
 
 # Entwicklung mit Eclipse
 * Falls noch nicht vorhanden: [Plugin buildship](https://projects.eclipse.org/projects/tools.buildship) installieren
