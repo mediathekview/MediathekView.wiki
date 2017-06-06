@@ -94,6 +94,10 @@ Um den Rest wie das runterladen von Gradle kümmert sich der Wrapper.
 
 
 ## Eclipse
+1. Package "mediathek" aufklappen
+2. Rechtsklick auf Main.java
+3. `Run As` -> `Java Application`
+
 ## Netbeans
 1. Rechtsklick auf das Projekt z.B. MediathekView
 2. Run
