@@ -1,5 +1,3 @@
-## Status: Vorschlag
-Diese Wiki-Seite ist im Status WIP (Work in Progress).
 
 ## Code-Stil
 Es wird der [Google Java Style](https://google.github.io/styleguide/javaguide.html) genutzt. 
@@ -60,24 +58,9 @@ Alter Code wird im alten Stil belassen, um Pull-Requests und Commits auf das nö
 ### Exceptions
 * Checked exceptions (`extends Exception`) werden nur mit Begründung genutzt. Ansonsten werden unchecked exceptions genutzt (`extends RuntimeException`). 
 
-> Anmerkung Nicklas2751: 
-> 
-> Ich würde diesen Punk raus nehmen. Exceptions sind m.M ein wichtiges Instrument in Java um andere Klassen zur Fehlerbehandlung zu zwingen und nicht direkt die ganze Applikation durch eine RuntimeException zu beenden. Für den Anwender ist es z.B. angenehmer wenn er bei einem Fehler einen Hinweis bekommt statt, dass das Programm einfach abstürzt. Allgemein eher wenn eine Exception nötig ist dann bitte eine checked Exception die kann man behandlen und entsprechend einfach loggen oder dem User, wenn nötigt, einen Hinweis anzeigen. Und das Argument wegen java 8 und lambdass, lambdsas sind sehr mächtig aber auch eine gefahr für clean code m.M. nach sollten diese nur für kleine, einfache Aufgben eingesetzt werden und damit fällt auch das Argument weg, dass Exceptions funktionale Programmierung da das funktionale nur in geringen MAße genutzt werden sollte.
->
-> Nicklas2751
->> Anmerkung Ben:
->> 
->> Natürlich dürfen hier unchecked Exceptions das Programm nicht beenden. Absoluter Konsens.
->> 
->> Ich würde hier einen Filter-Mechanismus vorschlagen, der etwa wie Interceptoren in JavaEE7 fungieren. Der Benutzer sollte in einer Statusleiste oder per Popup über einen unvorhergesehenen Fehler informiert werden.
->>
 >> Checked Exceptions sollten da benutzt werden, wo man gut darauf reagieren KANN und wo es sinnvoll ist. Etwa, bei einer fehlenden Konfiguration (neue wird erstellt), ggf. HTTP-Timeouts (neuer Versuch, wobei bei Lambdas und `CompletableFuture` das wieder eine unchecked exception wäre). 
 >> 
 >> Bei anderen Dingen, die wir dann nicht mehr kontrollieren können, sollten Exceptions aber nicht die Methodensignatur "beschmutzen". Das führt zu unnützen `throws`-Ketten in der call-Hierarchie oder zu unsinnigen Catches (`log.debug("Fehler bekannt, aber kann man eh nichts machen.", e);`). Und das sind, wenn man einen solchen Interceptor verwendet, erfahrungsgemäß die meisten Situationen.
->> 
->> Pro-Tipp: Ein weiterer solcher Interceptor könnte auch die Fehler an uns reporten.
->>
->> Ben
 
 
 * In einer Methode geworfene `RuntimeException`s werden nicht deklariert, nur dokumentiert per JavaDoc.
@@ -133,7 +116,7 @@ Es werden alle Analysen eingeschaltet, mit Ausnahmen von:
 * Wird eine Exception nicht weitergeworfen, muss sie geloggt werden.
 * Ist **absolut** ausgeschlossen, dass der Block nicht erreicht wird, loggt man im Level Trace.
 * Der Logger wird immer so definiert: `private static final Logger LOG = LoggerFactory.getLogger(Class.class);`.
-* Das Logging-Framework ist slf4j, damit das Backend (log4j, logback, usw.) bei Bedarf gewechselt werden kann.
+* Das Logging-Framework ist Log4J
 
 ## Tests
 Für jeden gelösten Issue sollte ein JUnit-Test existieren.
