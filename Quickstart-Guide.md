@@ -25,10 +25,10 @@ Dies kann z.B. hier verwendet werden: https://codenvy.io
 # Git Vorbereitungen
 Zuerst sollten wir die drei Hauptprojekte auschecken (Die Platzhalter in den eckigen Klammern müssen angepasst werden):
 ```
-git --gloabl user.name "[Username]"
-git --global user.email "[Mail-Adresse]"
+git config --global user.name "[Username]"
+git config --global user.email "[Mail-Adresse]"
 git clone https://github.com/mediathekview/MSearch.git
-git clone https://gitthub.com/mediathekview/MServer.git
+git clone https://github.com/mediathekview/MServer.git
 git clone https://github.com/mediathekview/MediathekView.git
 ```
 
