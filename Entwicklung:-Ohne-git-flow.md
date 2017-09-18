@@ -16,7 +16,7 @@ git pull --rebase origin develop # Rebase verhindert "Update von Upstream"-Merge
 
 # Beginn Entwicklung
 # Als Featuremame wird immer eine Issue-Nummer verwendet, optional kann zusätzlich noch ein Name vergeben werden.
-git checkout -b 'feature/#112' # Beispiel für Feature #112
+git checkout -b 'feature/112' # Beispiel für Feature #112
 
 # Entwicklung
 # Deine Änderungen am Code machen, mit `git add` und `git commit` arbeiten.
@@ -28,7 +28,7 @@ git checkout develop
 git pull --rebase origin develop
 
 # Fertigstellen: Mergen & Hochladen
-git merge --no-ff 'feature/#112' # Änderungen in `develop` mergen, --no-ff erzwingt einen Merge-Commit.
+git merge --no-ff 'feature/112' # Änderungen in `develop` mergen, --no-ff erzwingt einen Merge-Commit.
 git push origin develop # Änderungen hochladen
 ```
 Nach Fertigstellung des Features entferne das Label "InBearbeitung" beim Issue wieder und füge "Fertig" hinzu, setze Assignees zusätzlich auf alex1702.
@@ -47,13 +47,13 @@ git pull --rebase origin master
 # Beginn Entwicklung
 # Als Hotfix-Name wird wieder nur eine Issue Nummer verwendet, optional kann auch hier
 # zusätzlich noch ein Name vergeben werden.
-git checkout -b 'hotfix/#113' master # Beispiel für Bug #113
+git checkout -b 'hotfix/113' master # Beispiel für Bug #113
 
 # Entwicklung
 # Deine Änderungen am Code machen, mit `git add` und `git commit` arbeiten.
 
 # Fertigstellung: Hochladen.
-git push origin 'hotfix/#113' # Hochladen des Hotfix zu GitHub
+git push origin 'hotfix/113' # Hochladen des Hotfix zu GitHub
 ```
 
 Nach Fertigstellung dann im Issue das Label "InBearbeitung" wieder entfernen und füge stattdessen "Fertig" hinzufügen.
