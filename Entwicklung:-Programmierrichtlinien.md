@@ -1,6 +1,6 @@
 
 ## Code-Stil
-Es wird der [Google Java Style](https://google.github.io/styleguide/javaguide.html) genutzt. 
+Es wird der [Google Java Style](https://google.github.io/styleguide/javaguide.html) genutzt. Für Eclipse und co können entsprechende Einstellungen hier gefunden werden: [GitHub - Google Styleguide](https://github.com/google/styleguide)
 
 Warum der Google-Stil? Nun, er ist einer der wenigen Java-Styles, der nicht nur teilweise, sondern durchgängig (d.h. in ziemlich allen Belangen) definiert wurde. Daneben wurde er auf Lesbarkeit optimiert, und nicht auf althergebrachte Probleme. Tabs haben etwa den Vorteil, individuell einstellbar zu sein und brauchen weniger Platz. Das Problem bei Tabs entsteht aber letztlich bei der Ausrichtung (nicht Einrückung, sondern alles nach dem ersten Zeichen). Daneben ist das Argument, dass ein Tab nur ein Byte einnimmt, heutzutage nicht mehr sehr wesentlich.
 
