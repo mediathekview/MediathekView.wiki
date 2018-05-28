@@ -27,12 +27,12 @@ Zuerst sollten wir die drei Hauptprojekte auschecken (Die Platzhalter in den eck
 ```
 git config --global user.name "[Username]"
 git config --global user.email "[Mail-Adresse]"
-git clone https://github.com/mediathekview/MSearch.git
+git clone https://github.com/mediathekview/MLib.git
 git clone https://github.com/mediathekview/MServer.git
 git clone https://github.com/mediathekview/MediathekView.git
 ```
 
-# Import in die einzelnen IDES
+# Import in die einzelnen IDEs
 ## Eclipse
 In Eclipse wird für Gradle das folgende Plugin benötigt:
 http://projects.eclipse.org/projects/tools.buildship
