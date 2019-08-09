@@ -1,6 +1,6 @@
 Für neue Entwickler hier ein Quickstart Guide: https://github.com/mediathekview/MediathekView/wiki/Quickstart-Guide
 
-Um den Code für die Zukunft wartbar zu halten und Bugs zu minimieren sollte der Code so sauber wie nötig geschrieben werden. Hierzu empfhielt sich z.B. folgende Lektüre: [http://blog.bbv.ch:80/wp-content/uploads/2013/06/Clean-Code-V2.1.pdf](https://web.archive.org/web/20131127001905/http://blog.bbv.ch:80/wp-content/uploads/2013/06/Clean-Code-V2.1.pdf)
+Um den Code für die Zukunft wartbar zu halten und Bugs zu minimieren sollte der Code so sauber wie nötig geschrieben werden. Hierzu empfhielt sich z.B. folgende Lektüre: https://www.bbv.ch/images/bbv/pdf/downloads/V2_Clean_Code_V3.pdf [(archived)](https://web.archive.org/web/20190809104453/https://www.bbv.ch/images/bbv/pdf/downloads/V2_Clean_Code_V3.pdf)
 
 # Voraussetzungen
 - Java 8 JDK (für OpenJDK wird zusätzlich JavaFX benötigt)
