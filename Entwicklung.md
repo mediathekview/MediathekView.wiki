@@ -38,14 +38,13 @@ Issues können automatisch durch Keywords bei Commits auf `master` geschlossen w
 # Bauen und starten an der Kommandozeile
 ```bash
 cd MediathekView
-./gradlew run
+./mvnw clean install
 ```
 
 # Entwicklung mit Netbeans
 * Verzeichnisse `MLib` und `MediathekView` mit Netbeans öffnen
 
 # Entwicklung mit Eclipse
-* Falls noch nicht vorhanden: [Plugin buildship](https://projects.eclipse.org/projects/tools.buildship) installieren
-* Projekt `MediathekView` als Gradle-Projekt importieren. `MSearch` wird automatisch mit importiert.
+* Projekt `MediathekView` als Maven-Projekt importieren.
 
 [CheatSheet]: https://danielkummer.github.io/git-flow-cheatsheet/index.de_DE.html
