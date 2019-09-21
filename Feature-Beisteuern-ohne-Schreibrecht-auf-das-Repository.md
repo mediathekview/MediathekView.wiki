@@ -1,19 +1,24 @@
 Das Haupt-Repository von MV git://github.com/mediathekview/MediathekView.git ist nicht für jedermann schreibbar. Ohne Schreibrecht sind keine pushes dorthin möglich! Trotzdem kann man aber zumindest einen pull request erstellen und auf diesem Weg den Entwicklern und Maintainern Code anbieten.
 
 # Further Reading
-Dazu gibt es [hier](https://help.github.com/en/articles/creating-a-pull-request) eine Anleitung, die hier nochmal für git-Anfänger Schritt für Schritt nacherzählt, wie ein git-Anfänger ohne MV Schreibrecht einen pull request erstellen konnte.
+Die Anleitung [creating a pull request](https://help.github.com/en/articles/creating-a-pull-request) wird in diesem Beitrag hier im Prinzip mit kleinen Ergänzungen nacherzählt: "Wie ein git-Anfänger ohne MV repo Schreibrecht einen pull request erstellte".
 
 
 # Vorbereitung
-Das Ziel dieser Anleitung ist, den pull request nicht direkt vom lokalen PC ins MV repo zu erstellen, sondern über ein "Makler-Repository", auf das man Schreibrechte hat:
+Das Ziel dieser Anleitung ist, den pull request nicht direkt vom lokalen PC ins MV repo zu erstellen, sondern über ein "Makler-Repository", auf das man Schreibrechte hat. Dazu brauchen wir ein "Makler-Repository" und müssen es unserem lokalen Klon des MV Repository dann auch bekannt machen.
 
+Im Detail:
 * Kennung bei github anlegen
 * bei github einloggen
 * in github das MV repo besuchen https://github.com/mediathekview/MediathekView
 * im MV repo einen fork anlegen (Gabel-Symbol und Text fork rechts oben)
 * auf dem lokalen MV Klon des MV repo den eigenen fork von MV als Rückkanal bekanntmachen
 
-`git remote add upstream git://github.com/myGithubAccount/MediathekView.git`
+ `git remote add upstream git://github.com/myGithubAccount/MediathekView.git`
+
+* ggfs. jeden push per default in den upstream leiten
+
+ `git config push.default upstream`
 
 # Fork-übergreifenden pull request erstellen
 
