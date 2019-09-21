@@ -15,6 +15,8 @@ Das Ziel dieser Anleitung ist, den pull request nicht direkt vom lokalen PC ins 
 * Code muss ins lokale Repository commited sein, etwa im branch `feature/meineumel`
 * lokalen branch `feature/meineumel` pushen in den upstream (Fork git://github.com/myGithubAccount/MediathekView.git)
  - TODO Kommandozeile für den push in das upstream Repository ergänzen
+ - z.B. den push per default in den upstream leiten `git config push.default upstream`
+ - Für Kommandozeile ggfs auf diese Anleitung verweisen: https://stackoverflow.com/questions/8170558/git-push-set-target-for-branch
  - unter Windows geht das sehr schön mit TortoiseGit: Ziel-Repository aussuchen (nicht origin, sondern upstream). Name des Quell-Branch ins Feld Ziel-Branch eingeben. (TODO Screenshot)
 * im github account in das Fork repository wechseln
 * im Fork repository den branch `feature/meineumel` auswählen
@@ -23,4 +25,7 @@ Das Ziel dieser Anleitung ist, den pull request nicht direkt vom lokalen PC ins 
 * als base dort der `develop branch`
 * als head repository muss das MV repo von myGithubAccount ausgewählt sein
 * als compare branch hier `feature/meineumel`
+* Pull request absenden und der Dinge harren die da kommen.
+
+Fertig. War aber auch einfach... hth!
 
