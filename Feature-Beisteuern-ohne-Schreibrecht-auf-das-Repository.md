@@ -1,5 +1,9 @@
 Das Haupt-Repository von MV git://github.com/mediathekview/MediathekView.git ist nicht für jedermann schreibbar. Ohne Schreibrecht sind keine pushes dorthin möglich! Trotzdem kann man aber zumindest einen pull request erstellen und auf diesem Weg den Entwicklern und Maintainern Code anbieten.
 
+# Further Reading
+Dazu gibt es [hier](https://help.github.com/en/articles/creating-a-pull-request) eine Anleitung, die hier nochmal für git-Anfänger Schritt für Schritt nacherzählt, wie ein git-Anfänger ohne MV Schreibrecht einen pull request erstellen konnte.
+
+
 # Vorbereitung
 Das Ziel dieser Anleitung ist, den pull request nicht direkt vom lokalen PC ins MV repo zu erstellen, sondern über ein "Makler-Repository", auf das man Schreibrechte hat:
 
