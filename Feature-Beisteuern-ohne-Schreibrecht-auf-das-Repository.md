@@ -25,12 +25,14 @@ Im Detail:
 Der Plan ist grob skizziert, vom lokalen Klon aus den Code des feature-branch `feature/meineumel` in ein für Dich schreibbares "Makler-Repository" auf github (in den oben erstellten Fork!) wiederum als des feature-branch `feature/meineumel` zu schreiben. Und vom "Makler-Repository" aus in der github Plattform einen fork-übergreifenden pull request erstellen für `feature/meineumel` nach `develop`. - Den pull request bekommen dann die MV maintainer zu sehen.
 
 Im Detail:
-* Code muss ins lokale Repository commited sein, etwa im branch `feature/meineumel`
+* Wurden neue Dateien erstellt, müssen diese mit `git add relativer/Pfad/meineDatei` für Repository "vorgemerkt" werden 
+* neuer und geänderter Code, der zur Änderung gehört, muss ins lokale Repository committed sein, etwa im branch `feature/meineumel`
+* man muss nicht jede einzelne Datei, in der man Änderungen gemacht hat, die aber nicht für das feature benötigt werden, committen. Man kann beim commit die ins repository zu übertragenden Dateien auswählen.
 * lokalen branch `feature/meineumel` pushen in den upstream (Fork git://github.com/myGithubAccount/MediathekView.git)
  - TODO Kommandozeile für den push in das upstream Repository ergänzen
  - z.B. den push per default in den upstream leiten `git config push.default upstream`
- - Für Kommandozeile ggfs auf diese Anleitung verweisen: https://stackoverflow.com/questions/8170558/git-push-set-target-for-branch
- - unter Windows geht das sehr schön mit TortoiseGit: Ziel-Repository aussuchen (nicht origin, sondern upstream). Name des Quell-Branch ins Feld Ziel-Branch eingeben. (TODO Screenshot)
+ - Für Kommandozeile ggfs. auf diese Anleitung verweisen: https://stackoverflow.com/questions/8170558/git-push-set-target-for-branch
+ - unter Windows geht das auch sehr schön Klickibunti mit TortoiseGit: Ziel-Repository aussuchen (nicht origin, sondern upstream). Name des Quell-Branch ins Feld Ziel-Branch eingeben. (TODO Screenshot)
 * im github account in das Fork repository wechseln
 * im Fork repository den branch `feature/meineumel` auswählen
 * im Fork repository new pull request auswählen
