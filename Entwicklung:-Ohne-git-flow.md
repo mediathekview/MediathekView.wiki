@@ -27,11 +27,13 @@ git fetch -p
 git checkout develop
 git pull --rebase origin develop
 
-# Fertigstellen: Mergen & Hochladen
+# Fertigstellen: Mergen & Hochladen - sofern Schreibrecht auf repo
 git merge --no-ff 'feature/112' # Änderungen in `develop` mergen, --no-ff erzwingt einen Merge-Commit.
 git push origin develop # Änderungen hochladen
 ```
 Nach Fertigstellung des Features entferne das Label "InBearbeitung" beim Issue wieder und füge "Fertig" hinzu, setze Assignees zusätzlich auf alex1702.
+
+[[Feature Beisteuern ohne Schreibrecht auf das Repository]] braucht einen kleinen Umweg.
 
 ## HotFix entwickeln
 Issue auf GitHub erstellen oder vorhandenes verwenden. z.B. #113.
