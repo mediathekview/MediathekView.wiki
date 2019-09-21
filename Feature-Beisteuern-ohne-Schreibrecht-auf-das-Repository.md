@@ -12,6 +12,10 @@ Das Ziel dieser Anleitung ist, den pull request nicht direkt vom lokalen PC ins 
 `git remote add upstream git://github.com/myGithubAccount/MediathekView.git`
 
 # Fork-übergreifenden pull request erstellen
+
+Der Plan ist grob skizziert, vom lokalen Klon aus den Code des feature-branch `feature/meineumel` in ein für Dich schreibbares "Makler-Repository" auf github (in den oben erstellten Fork!) wiederum als des feature-branch `feature/meineumel` zu schreiben. Und vom "Makler-Repository" aus in der github Plattform einen fork-übergreifenden pull request erstellen für `feature/meineumel` nach `develop`. - Den pull request bekommen dann die MV maintainer zu sehen.
+
+Im Detail:
 * Code muss ins lokale Repository commited sein, etwa im branch `feature/meineumel`
 * lokalen branch `feature/meineumel` pushen in den upstream (Fork git://github.com/myGithubAccount/MediathekView.git)
  - TODO Kommandozeile für den push in das upstream Repository ergänzen
