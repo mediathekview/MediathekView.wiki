@@ -1,9 +1,26 @@
 Das Repository von MV ist nicht für jedermann schreibbar. Ohne Schreibrecht kann man aber zumindest einen pull request erstellen und auf diesem Weg den Entwicklern Code anbieten.
 
-Ein Weg, das zu tun:
+# Vorbereitung
+Das Ziel dieser Anleitung ist, den pull request nicht direkt vom lokalen PC ins MV repo zu erstellen, sondern über ein "Makler-Repository", auf das man Schreibrechte hat:
+
 * Kennung bei github anlegen
-* im der eigenen github account einen clone des MV repository erzeugen
-  (In diesem MV-Klon auf github hat man Schreibrechte und kann pull requests z.B. gegen das Original MV repository erstellen
-* auf dem lokalen Klon den github Klon als Rückkanal bekanntmachen
+* bei github einloggen
+* in github das MV repo besuchen https://github.com/mediathekview/MediathekView
+* im MV repo einen fork anlegen (Gabel-Symbol und Text fork rechts oben)
+* auf dem lokalen MV Klon des MV repo den eigenen fork von MV als Rückkanal bekanntmachen
 
 `git remote add upstream git://github.com/myGithubAccount/MediathekView.git`
+
+# Fork-übergreifenden pull request erstellen
+* Code muss ins lokale Repository commited sein, etwa im branch `feature/meineumel`
+* lokalen branch `feature/meineumel` pushen in den upstream (Fork git://github.com/myGithubAccount/MediathekView.git)
+ - TODO Kommandozeile für den push in das upstream Repository ergänzen
+ - unter Windows geht das sehr schön mit TortoiseGit: Ziel-Repository aussuchen (nicht origin, sondern upstream). Name des Quell-Branch ins Feld Ziel-Branch eingeben. (TODO Screenshot)
+* im github account in das Fork repository wechseln
+* im Fork repository den branch `feature/meineumel` auswählen
+* im Fork repository new pull request auswählen
+* als base repository muss das MV repo von github account mediathekview ausgewählt sein
+* als base dort der `develop branch`
+* als head repository muss das MV repo von myGithubAccount ausgewählt sein
+* als compare branch hier `feature/meineumel`
+
