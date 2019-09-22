@@ -32,7 +32,7 @@ Im Detail:
  - TODO Kommandozeile für den push in das upstream Repository ergänzen
  - z.B. den push per default in den upstream leiten `git config push.default upstream`
  - Für Kommandozeile ggfs. auf diese Anleitung verweisen: https://stackoverflow.com/questions/8170558/git-push-set-target-for-branch
- - unter Windows geht das auch sehr schön Klickibunti mit TortoiseGit: Ziel-Repository aussuchen (nicht origin, sondern upstream). Name des Quell-Branch ins Feld Ziel-Branch eingeben. (TODO Screenshot)
+ - unter Windows geht entsprechendes push z.B. mit TortoiseGit sehr schön: Unter Destination: [x] Remote: `upstream` (nicht origin).  Unter Ref: Local `feature/meineumel` und auch unter Remote: `feature/meineumel`
 * im github account in das Fork repository wechseln
 * im Fork repository den branch `feature/meineumel` auswählen
 * im Fork repository new pull request auswählen
