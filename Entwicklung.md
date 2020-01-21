@@ -16,7 +16,7 @@ cd MediathekView
 ```
 
 ## Workflow
-Wir setzten Git Flow als Workflow ein. Wir empfehlen die dazugehörigen Tools zu verwenden. Es ist es aber auch möglich mit reinem Git zu arbeiten.
+Wir setzten Git Flow als Workflow ein. Wir empfehlen die dazugehörigen Tools zu verwenden. Es ist aber auch möglich mit reinem Git zu arbeiten.
 
 - [[mit Tools|Entwicklung:-git-flow]] (**empfohlen**)
 - [[ohne Tools|Entwicklung:-Ohne-git-flow]]
