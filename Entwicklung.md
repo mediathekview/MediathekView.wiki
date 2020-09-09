@@ -35,7 +35,7 @@ git push origin :[branchname]
 # Allgemeiner GitHub Hinweis
 Issues können automatisch durch Keywords bei Commits auf `master` geschlossen werden: [Closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
 
-# Bauen und starten an der Kommandozeile (Linux und macOS)
+# Bauen und starten an der Kommandozeile
 ```bash
 cd MediathekView
 mvn clean install
