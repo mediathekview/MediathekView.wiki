@@ -21,7 +21,7 @@ Es wird der [Google Java Style](https://google.github.io/styleguide/javaguide.ht
 * Einrückung: Zwei Spaces. Keine Tabs.
 * Konstanten (`static final`) an den Anfang, in Großbuchstaben.
 * `null` wird nicht genutzt.
-* Imports werden alfabetisch sortiert. Ausnahme sind die Projekteigenen Klassen -- die stehen am Anfang.
+* Imports werden alphabetisch sortiert. Ausnahme sind die Projekteigenen Klassen -- die stehen am Anfang.
 * `else` ist zu vermeiden.
 * Es sind nicht mehr als drei Einrückungsebenen zu nutzen (kein zu tiefes verschachteln von `if`/`for`/`while` etc.).
 
