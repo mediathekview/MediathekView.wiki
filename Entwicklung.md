@@ -35,10 +35,10 @@ git push origin :[branchname]
 # Allgemeiner GitHub Hinweis
 Issues können automatisch durch Keywords bei Commits auf `master` geschlossen werden: [Closing issues via commit messages](https://help.github.com/articles/closing-issues-via-commit-messages/)
 
-# Bauen und starten an der Kommandozeile
+# Bauen und starten an der Kommandozeile (Linux und macOS)
 ```bash
 cd MediathekView
-./mvnw clean install
+mvn clean install
 cd target
 java —-preview -jar MediathekView.jar
 ```
