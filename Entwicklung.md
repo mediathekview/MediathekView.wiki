@@ -3,7 +3,7 @@ Für neue Entwickler hier ein Quickstart Guide: https://github.com/mediathekview
 Um den Code für die Zukunft wartbar zu halten und Bugs zu minimieren sollte der Code so sauber wie nötig geschrieben werden. Hierzu empfhielt sich z.B. folgende Lektüre: https://www.bbv.ch/images/bbv/pdf/downloads/V2_Clean_Code_V3.pdf [(archivierte Version)](https://web.archive.org/web/20190809104453/https://www.bbv.ch/images/bbv/pdf/downloads/V2_Clean_Code_V3.pdf)
 
 # Voraussetzungen
-- Java 8 JDK (für OpenJDK wird zusätzlich JavaFX benötigt)
+- Java 14 JDK (für OpenJDK wird zusätzlich [JavaFX](https://openjfx.io/) benötigt)
 - `git`
 - `git-flow` (*optional*; eine Toolsammlung für vereinfachtes Arbeiten mit Git Flow, siehe [Workflow](#workflow)) 
 
