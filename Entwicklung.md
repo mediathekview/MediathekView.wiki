@@ -3,7 +3,7 @@ Für neue Entwickler hier ein Quickstart Guide: https://github.com/mediathekview
 Um den Code für die Zukunft wartbar zu halten und Bugs zu minimieren sollte der Code so sauber wie nötig geschrieben werden. Hierzu empfhielt sich z.B. folgende Lektüre: https://www.bbv.ch/images/bbv/pdf/downloads/V2_Clean_Code_V3.pdf [(archivierte Version)](https://web.archive.org/web/20190809104453/https://www.bbv.ch/images/bbv/pdf/downloads/V2_Clean_Code_V3.pdf)
 
 # Voraussetzungen
-- Java 14 JDK
+- Java 15 JDK
 - `git`
 - `git-flow` (*optional*; eine Toolsammlung für vereinfachtes Arbeiten mit Git Flow, siehe [Workflow](#workflow)) 
 
@@ -40,7 +40,7 @@ Issues können automatisch durch Keywords bei Commits auf `master` geschlossen w
 cd MediathekView
 mvn clean install
 cd target
-java —-preview -jar MediathekView.jar
+java —-enable-preview -jar MediathekView.jar
 ```
 
 # Entwicklung mit Eclipse
