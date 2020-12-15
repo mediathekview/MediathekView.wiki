@@ -7,15 +7,14 @@ Auch ein regelmäßiges committen und pushen des jeweiligen lokalen branch Stand
 
 ## Allgemein
 - IDE: Eclipse / Netbeans / IntelliJ (**empfohlen**)
-- - IntelliJ Download: https://www.jetbrains.com/idea/ (Bei häufiger Mitarbeit besteht die Möglichkeit Projektgebunden eine Lizenz für sämtliche JetBrains Produkte zu erhalten bei Interesse mit Nicklas2751 Kontakt aufnehmen)
+- - IntelliJ Community Download: https://www.jetbrains.com/idea/ 
 - - Eclipse Download: https://eclipse.org/
+- JDK 15
 
 ## Windows
-- OpenJDK 11 / AdoptOpenJDK
 - Git: https://git-scm.com/
 
 ## Linux
-- OpenJDK 11
 - Git: https://wiki.ubuntuusers.de/Git/
 
 # Git Vorbereitungen
