@@ -1,4 +1,4 @@
-- [Cheatsheet][CheatSheet]
+- [Cheatsheet](https://danielkummer.github.io/git-flow-cheatsheet/index.de_DE.html)
 - [Überblick](http://nvie.com/files/Git-branching-model.pdf) (engl., PDF ~4MB)
 
 # Git Flow
