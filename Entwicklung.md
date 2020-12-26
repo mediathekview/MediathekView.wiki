@@ -38,7 +38,7 @@ Issues können automatisch durch Keywords bei Commits auf `master` geschlossen w
 # Bauen und starten an der Kommandozeile
 ```bash
 cd MediathekView
-mvn clean install
+./mvnw clean install
 cd target
 java —-enable-preview -jar MediathekView.jar
 ```
