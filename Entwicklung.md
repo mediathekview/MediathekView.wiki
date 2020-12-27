@@ -6,6 +6,7 @@ Um den Code für die Zukunft wartbar zu halten und Bugs zu minimieren sollte der
 - Java 15 JDK
 - `git`
 - `git-flow` (*optional*; eine Toolsammlung für vereinfachtes Arbeiten mit Git Flow, siehe [Workflow](#workflow)) 
+- `maven`
 
 # Code auschecken
 ```bash
@@ -38,11 +39,17 @@ Issues können automatisch durch Keywords bei Commits auf `master` geschlossen w
 # Bauen und starten an der Kommandozeile
 ```bash
 cd MediathekView
+mvn clean install
+cd target
+java —-enable-preview -jar MediathekView.jar
+```
+alternativ, ohne installiertes `maven`:
+```bash
+cd MediathekView
 ./mvnw clean install
 cd target
 java —-enable-preview -jar MediathekView.jar
 ```
-
 # Entwicklung mit Eclipse
 * Projekt `MediathekView` als Maven-Projekt importieren.
 
