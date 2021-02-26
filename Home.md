@@ -22,3 +22,8 @@ MediathekView kann nur Sendungen abspielen und herunterladen, die in den Mediath
 - SRF
 - SWR
 - WDR
+
+## Suchmaschinen für Firefox
+Passende Suchmaschinen-Plugins für Firefox gibt es beim **mycroftproject.com**:
+
+https://mycroftproject.com/search-engines.html?name=mediathekviewweb.de
