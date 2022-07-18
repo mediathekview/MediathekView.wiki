@@ -1,4 +1,4 @@
-#Kurzbeschreibung
+# Kurzbeschreibung
 **MediathekView** (abgekürzt: MV) ist eine Art Suchmaschine für Filme der Mediatheken der verschiedenen öffentlich-rechtlichen Sender.  
 MediathekView erlaubt es, sowohl Beiträge aus den Mediatheken direkt mit einem Programm eigener Wahl, beispielsweise dem VLC Media Player, abzuspielen oder herunterzuladen, als auch Sendereihen und Serien zu abonnieren, die dann automatisch heruntergeladen werden.
 
